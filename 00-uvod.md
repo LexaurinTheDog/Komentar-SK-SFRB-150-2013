@@ -4,12 +4,12 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 1. 2026**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 1. 2027**). Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027 (zmeny vykonané zákonmi č. 243/2026 Z. z. a č. 326/2026 Z. z.); prepracované boli ustanovenia § 8, § 10, § 14, § 14a, § 14c, § 14d, § 15 a § 23j. Ďalšie budúce znenia neboli ku dňu aktualizácie na Slov-Lexe evidované. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
 
 ## Základné údaje
 
 - **Číslo:** 150/2013 Z. z., **Účinnosť od:** 1. januára 2014
-- **Konsolidované znenie k:** 1. 1. 2026, **Zdroj:** [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2013/150/20260101.html)
+- **Konsolidované znenie k:** 1. 1. 2027, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2013/150/20270101.html)
 
 ## Metóda
 

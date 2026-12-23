@@ -42,65 +42,58 @@ Odsek 4 zavádza motivačný nástroj čiastočného odpustenia úveru (až do v
 ### § 14
 
 **Doslovné znenie:**
-> Podmienky poskytnutia podpory na obstaranie a obnovu zariadenia sociálnych služieb
+
+> **Podmienky poskytnutia podpory na obstaranie a obnovu zariadenia sociálnych služieb**
 >
-> (1)
-> Podporu na obstaranie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) a podporu na obnovu zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) možno poskytnúť žiadateľovi len vtedy, ak sa žiadateľ v zmluve zaviaže, že
+> (1) Podporu na obstaranie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) a podporu na obnovu zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) možno poskytnúť žiadateľovi len vtedy, ak sa žiadateľ v zmluve zaviaže, že
+>
 > a) zriadi záložné právo na zariadenie sociálnych služieb obstarané podľa tohto zákona v prospech fondu na zabezpečenie peňažných pohľadávok fondu vyplývajúcich z úveru a
+>
 > b) zriadi záložné právo na zariadenie sociálnych služieb obstarané podľa tohto zákona v prospech fondu na zabezpečenie dodržania podmienok podľa § 14e ods. 3.
 >
-> (2)
-> Podporu na zateplenie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) prvého bodu možno poskytnúť len vtedy, ak sú splnené podmienky podľa § 12 ods. 3 písm. d) prvého až tretieho bodu, § 13 ods. 1, ods. 2 písm. d) a e).
+> (2) Podporu na zateplenie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) prvého bodu možno poskytnúť len vtedy, ak sú splnené podmienky podľa § 12 ods. 3 písm. d) prvého až tretieho bodu, § 13 ods. 1, ods. 2 písm. d) a e).
 >
-> (3)
-> Podporu na obstaranie toho istého zariadenia sociálnych služieb je možné poskytnúť iba raz.
+> (3) Podporu na obstaranie toho istého zariadenia sociálnych služieb je možné poskytnúť iba raz.
 >
-> (4)
-> Podporu na obstaranie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) druhého bodu možno poskytnúť aj vtedy, ak žiadateľ uzavrel so zhotoviteľom zmluvu o budúcej kúpnej zmluve a kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie obstarávaného zariadenia sociálnych služieb.
+> (4) Podporu na obstaranie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) druhého bodu možno poskytnúť aj vtedy, ak žiadateľ uzavrel so stavebníkom zmluvu o budúcej kúpnej zmluve a kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie obstarávaného zariadenia sociálnych služieb.
 >
-> (5)
-> Na modernizáciu zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) druhého bodu sa ustanovenie § 6 ods. 4 použije primerane.
+> (5) Na modernizáciu zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) druhého bodu sa ustanovenie § 6 ods. 4 použije primerane.
 >
-> (6)
-> Podporu na obnovu zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) možno poskytnúť na týmto zákonom ustanovený rozsah obnovy súčasne alebo postupne na jednej budove. Na stavebné práce realizované pri obnove zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e), na ktoré sa už poskytla podpora podľa tohto zákona, nie je možné poskytnúť podporu opakovane.
+> (6) Podporu na obnovu zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) možno poskytnúť na týmto zákonom ustanovený rozsah obnovy súčasne alebo postupne na jednej budove. Na stavebné práce realizované pri obnove zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e), na ktoré sa už poskytla podpora podľa tohto zákona, nie je možné poskytnúť podporu opakovane.
 
-Ustanovenie upravuje podmienky pre poskytnutie podpory na obstaranie a obnovu zariadenia sociálnych služieb, čo predstavuje jeden z účelov podpory podľa § 6 ods. 1 písm. d) a e), t. j. financovanie zariadení určených na poskytovanie sociálnych služieb (napríklad zariadenia pre seniorov, zariadenia opatrovateľskej služby a podobné pobytové zariadenia sociálnych služieb). Odsek 1 stanovuje ako základnú podmienku zriadenie dvojitého záložného práva v prospech fondu — jedno na zabezpečenie samotnej peňažnej pohľadávky z úveru, druhé na zabezpečenie dodržania vecných (nefinančných) podmienok podľa § 14e ods. 3, teda povinnosti dlhodobo poskytovať sociálne služby v obstaranom alebo obnovenom zariadení. Táto duplicita zabezpečenia odráža dvojaký záujem fondu — návratnosť poskytnutých prostriedkov a zachovanie sociálneho účelu financovanej investície počas celej viazanosti.
+Ustanovenie upravuje podmienky pre poskytnutie podpory na obstaranie a obnovu zariadenia sociálnych služieb, čo predstavuje účely podpory podľa § 6 ods. 1 písm. d) a e), t. j. financovanie zariadení určených na poskytovanie sociálnych služieb (napríklad zariadenia pre seniorov, zariadenia opatrovateľskej služby a podobné pobytové zariadenia). Odsek 1 stanovuje ako základnú podmienku záväzok zriadiť dvojité záložné právo v prospech fondu — jedno na zabezpečenie peňažnej pohľadávky z úveru, druhé na zabezpečenie dodržania vecných podmienok podľa § 14e ods. 3, teda povinnosti poskytovať alebo zabezpečiť poskytovanie sociálnych služieb počas lehoty splatnosti úveru, najmenej 30 rokov, a nemeniť účel využitia zariadenia. Táto duplicita zabezpečenia odráža dvojaký záujem fondu — návratnosť poskytnutých prostriedkov a zachovanie sociálneho účelu financovanej investície.
 
-Odsek 2 prepája podmienky poskytnutia podpory na zateplenie zariadenia sociálnych služieb s podmienkami platnými pre zateplenie bytovej budovy podľa § 13 ods. 1 a vybraných písmen odseku 2 (systémová porucha a vyregulovanie vykurovacej sústavy), čím zabezpečuje jednotný energetický štandard bez ohľadu na typ budovy. Odsek 3 zavádza zásadu jedinečnosti podpory — na obstaranie toho istého zariadenia sociálnych služieb možno podporu poskytnúť len raz, čo bráni opakovanému financovaniu tej istej investície z prostriedkov fondu.
+Odsek 2 prepája podmienky podpory na zateplenie zariadenia sociálnych služieb s podmienkami platnými pre zateplenie bytovej budovy — vyžaduje sa splnenie § 12 ods. 3 písm. d) prvého až tretieho bodu (certifikovaný tepelnoizolačný systém, zhotoviteľ so správou z inšpekcie, nezávislý odborný technický dozor), § 13 ods. 1 (preukázané zlepšenie tepelnotechnických vlastností) a § 13 ods. 2 písm. d) a e) (vyregulovanie vykurovacej sústavy a užívanie budovy aspoň desať rokov), čím sa zabezpečuje jednotný energetický štandard bez ohľadu na typ budovy. Odsek 3 zavádza zásadu jedinečnosti podpory — na obstaranie toho istého zariadenia sociálnych služieb možno podporu poskytnúť len raz.
 
-Odsek 4 rieši špecifickú situáciu obstarania kúpou od zhotoviteľa formou zmluvy o budúcej kúpnej zmluve — umožňuje poskytnutie podpory ešte pred uzavretím samotnej kúpnej zmluvy, avšak s podmienkou, že táto bude uzavretá najneskôr do konca decembra druhého kalendárneho roka nasledujúceho po roku uzavretia zmluvy o budúcej kúpnej zmluve, a že žiadateľ dodatočne predloží kolaudačné rozhodnutie alebo osvedčenie. Ide o legislatívnu reflexiu praxe výstavby "na klúč", keď žiadateľ (napríklad obec) financuje budúcu kúpu zariadenia od developera či stavebnej spoločnosti ešte pred jeho dokončením. Odsek 5 odkazuje na primerané použitie § 6 ods. 4 pri modernizácii, čím rozširuje definičný rámec obnovy aj na zariadenia sociálnych služieb. Odsek 6 pripúšťa realizáciu zákonom vymedzeného rozsahu obnovy súčasne alebo v etapách, avšak vylučuje opakované financovanie tých istých už podporených stavebných prác, čím sa zabraňuje duplicitnému čerpaniu podpory na identický rozsah prác.
+Odsek 4 rieši obstaranie zariadenia kúpou na základe zmluvy o budúcej kúpnej zmluve — podporu možno poskytnúť ešte pred uzavretím samotnej kúpnej zmluvy, ak bude uzavretá najneskôr do konca decembra druhého kalendárneho roka nasledujúceho po roku uzavretia zmluvy a žiadateľ s ňou predloží právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie. Od 1. 1. 2027 novela zmenila označenie zmluvnej strany: zmluvu o budúcej kúpnej zmluve musí žiadateľ uzavrieť so „stavebníkom“ (predtým so „zhotoviteľom“). Úprava zjednocuje terminológiu s § 10 ods. 13 a zodpovedá tomu, že predávajúcim pri kúpe dokončenej stavby je spravidla osoba, ktorá stavbu uskutočňuje vo vlastnom mene ako stavebník (typicky developer), a nie zhotoviteľ, ktorý stavbu len realizuje na základe zmluvy o dielo. Ide o legislatívnu reflexiu praxe, keď žiadateľ (napríklad obec alebo samosprávny kraj) financuje budúcu kúpu zariadenia ešte pred jeho dokončením.
+
+Odsek 5 odkazuje na primerané použitie § 6 ods. 4 pri modernizácii, čím rozširuje vymedzenie modernizácie aj na zariadenia sociálnych služieb. Odsek 6 pripúšťa realizáciu zákonom vymedzeného rozsahu obnovy súčasne alebo v etapách na jednej budove, avšak vylučuje opakované financovanie tých istých už podporených stavebných prác, čím sa zabraňuje duplicitnému čerpaniu podpory na identický rozsah prác.
 
 ### § 14a
 
 **Doslovné znenie:**
-> Podmienky poskytnutia podpory na obstaranie technickej vybavenosti
->
-> (1)
-> Podporu na obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f) možno poskytnúť, ak bolo rozhodnuté o poskytnutí podpory na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b), na obstaranie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) alebo na obstaranie ubytovacieho domu podľa § 6 ods. 1 písm. h) alebo o poskytnutí dotácie na obstaranie nájomného bytu podľa osobitného predpisu.5)
->
-> (2)
-> Podporu na obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f) možno poskytnúť, ak súvisí s obstarávaním nájomných bytov, obstaraním zariadenia sociálnych služieb alebo s obstaraním ubytovacieho domu; túto podporu možno poskytnúť len jedenkrát.
->
-> (3)
-> K obstarávanému nájomnému bytu možno poskytnúť podporu len na jeden z druhov technickej vybavenosti podľa osobitného predpisu.33a)
->
-> (4)
-> K obstarávanému ubytovaciemu domu alebo obstarávanému zariadeniu sociálnych služieb nemožno poskytnúť podporu na garážové stojisko.
->
-> (5)
-> Ak obstaranie nájomného bytu, obstaranie zariadenia sociálnych služieb alebo obstaranie ubytovacieho domu podmieňuje aj obstaranie prislúchajúcej technickej vybavenosti, súčasťou žiadosti o podporu na obstaranie nájomného bytu, obstaranie zariadenia sociálnych služieb alebo obstaranie ubytovacieho domu je aj žiadosť o podporu na obstaranie technickej vybavenosti.
->
-> (6)
-> Podporu na obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f) druhého bodu možno poskytnúť aj vtedy, ak žiadateľ uzavrel so zhotoviteľom zmluvu o budúcej kúpnej zmluve a kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie, kolaudačné osvedčenie alebo osvedčenie o skutočnom zhotovení obstarávanej technickej vybavenosti.
->
-> (7)
-> Splnenie povinnosti podľa odseku 5 sa nevyžaduje, ak žiadateľ vyhlási, že obstaranie prislúchajúcej technickej vybavenosti zabezpečí bez podpory podľa tohto zákona.
 
-Ustanovenie upravuje podmienky poskytnutia podpory na technickú vybavenosť, ktorá predstavuje sprievodnú (akcesorickú) formu podpory viazanú na hlavnú investíciu — obstaranie nájomného bytu, zariadenia sociálnych služieb alebo ubytovacieho domu. Odsek 1 zdôrazňuje túto akcesorickú povahu tým, že podmieňuje poskytnutie podpory na technickú vybavenosť existenciou už prijatého (alebo súčasne prijímaného) rozhodnutia o podpore na hlavný účel, respektíve poskytnutím dotácie na nájomný byt podľa osobitného predpisu. Technická vybavenosť sama osebe teda nie je samostatným investičným účelom, ale nadväzujúcou súčasťou širšieho projektu bytovej alebo sociálnej infrastruktúry (typicky miestne komunikácie, parkovacie plochy, inžinierske siete, verejné osvetlenie a podobné prvky nevyhnutné na riadne užívanie hlavnej stavby).
+> **Podmienky poskytnutia podpory na obstaranie technickej vybavenosti**
+>
+> (1) Podporu na obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f) možno poskytnúť, ak bolo rozhodnuté o poskytnutí podpory na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b), na obstaranie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) alebo na obstaranie ubytovacieho domu podľa § 6 ods. 1 písm. h) alebo o poskytnutí dotácie na obstaranie nájomného bytu podľa osobitného predpisu.5)
+>
+> (2) Podporu na obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f) možno poskytnúť, ak súvisí s obstarávaním nájomných bytov, obstaraním zariadenia sociálnych služieb alebo s obstaraním ubytovacieho domu; túto podporu možno poskytnúť len jedenkrát.
+>
+> (3) K obstarávanému nájomnému bytu možno poskytnúť podporu len na jeden z druhov technickej vybavenosti podľa osobitného predpisu.33a)
+>
+> (4) K obstarávanému ubytovaciemu domu alebo obstarávanému zariadeniu sociálnych služieb nemožno poskytnúť podporu na garážové stojisko.
+>
+> (5) Ak obstaranie nájomného bytu, obstaranie zariadenia sociálnych služieb alebo obstaranie ubytovacieho domu podmieňuje aj obstaranie prislúchajúcej technickej vybavenosti, súčasťou žiadosti o podporu na obstaranie nájomného bytu, obstaranie zariadenia sociálnych služieb alebo obstaranie ubytovacieho domu je aj žiadosť o podporu na obstaranie technickej vybavenosti.
+>
+> (6) Podporu na obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f) druhého bodu možno poskytnúť aj vtedy, ak žiadateľ uzavrel so stavebníkom zmluvu o budúcej kúpnej zmluve a kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie, kolaudačné osvedčenie alebo osvedčenie o skutočnom zhotovení obstarávanej technickej vybavenosti.
+>
+> (7) Splnenie povinnosti podľa odseku 5 sa nevyžaduje, ak žiadateľ vyhlási, že obstaranie prislúchajúcej technickej vybavenosti zabezpečí bez podpory podľa tohto zákona.
 
-Odsek 2 zavádza jednorazovosť tejto podpory vo vzťahu k danej hlavnej investícii, odsek 3 obmedzuje rozsah podpory na jeden druh technickej vybavenosti k jednému nájomnému bytu podľa osobitného predpisu, a odsek 4 vylučuje z okruhu podporovanej technickej vybavenosti garážové stojisko pri ubytovacom dome alebo zariadení sociálnych služieb — zákonodarca tu zjavne vníma garážové stojisko pri týchto typoch stavieb ako nadštandardný, nie nevyhnutný prvok, na rozdiel od bežného bytového projektu. Odsek 5 zakotvuje procesnú previazanosť žiadostí — ak je technická vybavenosť podmienkou realizácie hlavnej stavby, žiadosť o jej podporu musí byť podaná súčasne so žiadosťou o hlavnú podporu, čím sa zabezpečuje koordinované posudzovanie oboch investícií fondom.
+Ustanovenie upravuje podmienky poskytnutia podpory na technickú vybavenosť, ktorá predstavuje sprievodnú (akcesorickú) formu podpory viazanú na hlavnú investíciu — obstaranie nájomného bytu, zariadenia sociálnych služieb alebo ubytovacieho domu. Odsek 1 zdôrazňuje túto akcesorickú povahu tým, že podmieňuje poskytnutie podpory na technickú vybavenosť rozhodnutím o poskytnutí podpory na hlavný účel, respektíve rozhodnutím o poskytnutí dotácie na nájomný byt podľa osobitného predpisu. Technická vybavenosť teda nie je samostatným investičným účelom, ale nadväzujúcou súčasťou širšieho projektu bytovej alebo sociálnej infrastruktúry (typicky miestne komunikácie, parkovacie plochy, inžinierske siete a podobné prvky nevyhnutné na riadne užívanie hlavnej stavby). Výšku podpory limituje § 8 ods. 1 písm. h), ktorý od 1. 1. 2027 umožňuje až 30 000 eur na jeden obstarávaný nájomný byt, obytnú miestnosť, ubytovaciu bunku alebo izbu.
 
-Odsek 6 poskytuje analogickú úľavu ako pri iných účeloch podpory pre prípad zmluvy o budúcej kúpnej zmluve so zhotoviteľom, s obdobnou dvojročnou lehotou na uzavretie následnej kúpnej zmluvy a povinnosťou preukázať kolaudáciu, kolaudačné osvedčenie alebo osvedčenie o skutočnom zhotovení. Odsek 7 napokon zmierňuje záväznosť previazanosti žiadostí podľa odseku 5 — ak žiadateľ vyhlási, že technickú vybavenosť zabezpečí z vlastných alebo iných zdrojov bez podpory fondu, nie je povinný podávať súčasnú žiadosť o jej podporu; ide o zohľadnenie situácií, keď žiadateľ nemá záujem čerpať podporu na všetky súvisiace investičné zložky projektu.
+Odsek 2 zavádza jednorazovosť tejto podpory vo vzťahu k danej hlavnej investícii, odsek 3 obmedzuje podporu na jeden z druhov technickej vybavenosti k jednému nájomnému bytu podľa osobitného predpisu a odsek 4 vylučuje podporu na garážové stojisko pri ubytovacom dome alebo zariadení sociálnych služieb — zákonodarca tu garážové stojisko pri týchto typoch stavieb nepovažuje za nevyhnutný prvok. Odsek 5 zakotvuje procesnú previazanosť žiadostí — ak obstaranie hlavnej stavby podmieňuje aj obstaranie technickej vybavenosti, žiadosť o jej podporu je súčasťou žiadosti o hlavnú podporu, čím sa zabezpečuje koordinované posudzovanie oboch investícií fondom.
+
+Odsek 6 poskytuje analogickú možnosť ako pri iných účeloch podpory pre prípad zmluvy o budúcej kúpnej zmluve, s rovnakou lehotou na uzavretie následnej kúpnej zmluvy (do konca decembra druhého kalendárneho roka nasledujúceho po roku uzavretia zmluvy) a povinnosťou predložiť právoplatné kolaudačné rozhodnutie, kolaudačné osvedčenie alebo osvedčenie o skutočnom zhotovení. Od 1. 1. 2027 musí byť druhou zmluvnou stranou „stavebník“ (predtým „zhotoviteľ“), čím sa terminológia zjednotila s § 10 ods. 13, § 14 ods. 4, § 14c ods. 4 a § 14d ods. 6; predávajúcim má byť osoba, ktorá technickú vybavenosť uskutočňuje vo vlastnom mene, nie len dodávateľ stavebných prác. Odsek 7 zmierňuje previazanosť žiadostí podľa odseku 5 — ak žiadateľ vyhlási, že technickú vybavenosť zabezpečí bez podpory podľa tohto zákona (z vlastných alebo iných zdrojov), nemusí žiadosť o jej podporu pripojiť.
 
 ### § 14b
 
@@ -132,76 +125,82 @@ Odsek 5 rozširuje pojem "kúpa pozemku" aj na vyplatenie už poskytnutého úve
 ### § 14c
 
 **Doslovné znenie:**
-> Podmienky poskytnutia podpory na obstaranie ubytovacieho domu
+
+> **Podmienky poskytnutia podpory na obstaranie ubytovacieho domu**
 >
-> (1)
-> Podporu na obstaranie ubytovacieho domu podľa § 6 ods. 1 písm. h) možno poskytnúť len vtedy, ak
+> (1) Podporu na obstaranie ubytovacieho domu podľa § 6 ods. 1 písm. h) možno poskytnúť len vtedy, ak
+>
 > a) počet ubytovacích buniek v ubytovacom dome je najmenej 10,
+>
 > b) sa žiadateľ v zmluve zaviaže, že
+>
 > 1. zriadi záložné právo na ubytovací dom obstaraný podľa tohto zákona v prospech fondu na zabezpečenie peňažných pohľadávok fondu vyplývajúcich z úveru a
+>
 > 2. zriadi záložné právo na ubytovací dom obstaraný podľa tohto zákona v prospech fondu na zabezpečenie dodržania podmienok podľa § 14e ods. 4,
+>
 > c) sa žiadateľ zaviaže, že v zmluve zriadi záložné právo na ubytovací dom obstaraný podľa tohto zákona v prospech fondu.
 >
-> (2)
-> Podporu na obstaranie ubytovacieho domu možno poskytnúť len vtedy, ak sa stavba nachádza
+> (2) Podporu na obstaranie ubytovacieho domu možno poskytnúť len vtedy, ak sa stavba nachádza
+>
 > a) v meste alebo v priľahlých s mestom priamo susediacich obciach alebo
+>
 > b) v obci, na území ktorej sa realizuje výstavba priemyselného parku alebo sa nachádza priemyselný park, alebo
+>
 > c) v obci, na území ktorej sa nachádza prevádzkareň žiadateľa podľa § 7 ods. 1 písm. g) minimálne s 500 zamestnancami.
 >
-> (3)
-> Podporu na obstaranie toho istého ubytovacieho domu je možné poskytnúť iba raz.
+> (3) Podporu na obstaranie toho istého ubytovacieho domu je možné poskytnúť iba raz.
 >
-> (4)
-> Podporu na obstaranie ubytovacieho domu podľa § 6 ods. 1 písm. h) druhého bodu možno poskytnúť aj vtedy, ak žiadateľ uzavrel so zhotoviteľom zmluvu o budúcej kúpnej zmluve a kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie obstarávaného ubytovacieho domu.
+> (4) Podporu na obstaranie ubytovacieho domu podľa § 6 ods. 1 písm. h) druhého bodu možno poskytnúť aj vtedy, ak žiadateľ uzavrel so stavebníkom zmluvu o budúcej kúpnej zmluve a kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie obstarávaného ubytovacieho domu.
 >
-> (5)
-> Podporu na obstaranie ubytovacieho domu nie je možné poskytnúť, ak sa obstaráva stavebnou úpravou bytovej budovy, na ktorej obstaranie bola poskytnutá podpora podľa tohto zákona alebo dotácia z verejných prostriedkov.34)
+> (5) Podporu na obstaranie ubytovacieho domu nie je možné poskytnúť, ak sa obstaráva stavebnou úpravou bytovej budovy, na ktorej obstaranie bola poskytnutá podpora podľa tohto zákona alebo dotácia z verejných prostriedkov.34)
 
-Ustanovenie upravuje podmienky podpory na obstaranie ubytovacieho domu, ktorý je od novelizácie zákona samostatným účelom podpory zameraným najmä na riešenie ubytovania zamestnancov (typicky v priemyselných zónach s vysokou koncentráciou pracovných miest). Odsek 1 písm. a) stanovuje minimálnu kapacitu ubytovacieho domu na 10 ubytovacích buniek, čím vylučuje z podpory drobné, kapacitne nevýznamné projekty a zameriava fond na stavby s reálnym prínosom pre riešenie bytovej/ubytovacej núdze na danom území. Písmená b) a c) opäť zavádzajú dvojité záložné právo — na zabezpečenie pohľadávky z úveru a na zabezpečenie dodržania vecných podmienok podľa § 14e ods. 4 (dlhodobé poskytovanie ubytovania), pričom písmeno c) je formulačne redundantné voči písmenu b) druhému bodu, čo je dôsledkom postupných novelizácií tohto ustanovenia.
+Ustanovenie upravuje podmienky podpory na obstaranie ubytovacieho domu, ktorý je samostatným účelom podpory podľa § 6 ods. 1 písm. h) zameraným najmä na riešenie ubytovania zamestnancov (typicky v priemyselných zónach s vysokou koncentráciou pracovných miest). Odsek 1 písm. a) stanovuje minimálnu kapacitu 10 ubytovacích buniek, čím vylučuje z podpory drobné projekty. Písmená b) a c) zavádzajú dvojité záložné právo — na zabezpečenie pohľadávky z úveru a na zabezpečenie dodržania podmienok podľa § 14e ods. 4 (poskytovanie ubytovania počas lehoty splatnosti úveru, najmenej 20 rokov, so zákazom zmeny účelu), pričom písmeno c) je formulačne redundantné voči písmenu b) prvému bodu, čo je dôsledkom postupných novelizácií tohto ustanovenia.
 
-Odsek 2 vymedzuje lokalizačné podmienky pre umiestnenie ubytovacieho domu, a to alternatívne — mestská alebo priľahlá obec, obec s priemyselným parkom, alebo obec, kde má žiadateľ (zamestnávateľ podľa § 7 ods. 1 písm. g)) prevádzkareň s minimálne 500 zamestnancami. Tieto kritériá odrážajú zámer zákonodarcu smerovať podporu do lokalít s reálnym dopytom po ubytovaní v súvislosti so zamestnanosťou, najmä v priemyselných regiónoch s vysokou koncentráciou pracovnej sily dochádzajúcej z iných regiónov alebo zo zahraničia.
+Odsek 2 vymedzuje alternatívne lokalizačné podmienky — mesto alebo s ním priamo susediaca obec, obec s priemyselným parkom (aj vo výstavbe) alebo obec, kde má žiadateľ podľa § 7 ods. 1 písm. g) (iná právnická osoba, typicky zamestnávateľ) prevádzkareň s minimálne 500 zamestnancami. Tieto kritériá smerujú podporu do lokalít s reálnym dopytom po ubytovaní v súvislosti so zamestnanosťou, najmä v regiónoch s pracovnou silou dochádzajúcou z iných regiónov alebo zo zahraničia.
 
-Odsek 3 opäť zakotvuje jedinečnosť podpory na obstaranie toho istého ubytovacieho domu. Odsek 4 poskytuje rovnakú úľavu pri zmluve o budúcej kúpnej zmluve ako pri iných účeloch podpory. Odsek 5 obsahuje dôležité obmedzenie — podporu na obstaranie ubytovacieho domu nemožno poskytnúť, ak sa tento obstaráva stavebnou úpravou bytovej budovy, na ktorú už bola poskytnutá podpora fondu alebo dotácia z verejných prostriedkov. Toto ustanovenie bráni obchádzaniu pravidiel podpory tak, že by sa bytová budova financovaná z verejných zdrojov účelovo "prekvalifikovala" na ubytovací dom s cieľom čerpania ďalšej podpory na tú istú stavbu, čím sa chráni zásada, že jedna investícia môže byť z verejných zdrojov podporená len jedenkrát a len na svoj pôvodný účel.
+Odsek 3 zakotvuje jedinečnosť podpory na obstaranie toho istého ubytovacieho domu. Odsek 4 umožňuje poskytnúť podporu na kúpu ubytovacieho domu aj na základe zmluvy o budúcej kúpnej zmluve, ak kúpna zmluva bude uzavretá najneskôr do konca decembra druhého kalendárneho roka nasledujúceho po roku uzavretia zmluvy a žiadateľ s ňou predloží právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie. Od 1. 1. 2027 musí byť zmluva o budúcej kúpnej zmluve uzavretá so „stavebníkom“ (predtým so „zhotoviteľom“) — novela tým zjednotila terminológiu s § 10 ods. 13 a s ostatnými účelmi podpory; predávajúcim má byť osoba, ktorá stavbu uskutočňuje vo vlastnom mene (typicky developer), nie len zhotoviteľ stavebných prác.
+
+Odsek 5 obsahuje dôležité obmedzenie — podporu na obstaranie ubytovacieho domu nemožno poskytnúť, ak sa obstaráva stavebnou úpravou bytovej budovy, na ktorej obstaranie už bola poskytnutá podpora podľa tohto zákona alebo dotácia z verejných prostriedkov. Ustanovenie bráni obchádzaniu pravidiel tak, že by sa bytová budova financovaná z verejných zdrojov účelovo „prekvalifikovala“ na ubytovací dom s cieľom čerpania ďalšej podpory na tú istú stavbu, čím sa chráni zásada, že jedna investícia môže byť z verejných zdrojov podporená len raz a len na svoj pôvodný účel.
 
 ### § 14d
 
 **Doslovné znenie:**
-> Podmienky poskytnutia podpory na obstaranie a obnovu internátu
+
+> **Podmienky poskytnutia podpory na obstaranie a obnovu internátu**
 >
-> (1)
-> Podporu na obstaranie internátu podľa § 6 ods. 1 písm. i) možno poskytnúť len vtedy, ak internát spĺňa požiadavky na vnútorné prostredie budov a minimálne požiadavky na ubytovacie zariadenia.
+> (1) Podporu na obstaranie internátu podľa § 6 ods. 1 písm. i) možno poskytnúť len vtedy, ak internát spĺňa požiadavky na vnútorné prostredie budov a minimálne požiadavky na ubytovacie zariadenia.
 >
-> (2)
-> Podporu na obstaranie internátu podľa § 6 ods. 1 písm. i) a podporu na obnovu internátu podľa § 6 ods. 1 písm. j) možno poskytnúť len vtedy, ak
+> (2) Podporu na obstaranie internátu podľa § 6 ods. 1 písm. i) a podporu na obnovu internátu podľa § 6 ods. 1 písm. j) možno poskytnúť len vtedy, ak
+>
 > a) počet izieb v internáte je najmenej 20,
+>
 > b) najmenej 80 % izieb v obstarávanom internáte alebo obnovovanom internáte bude poskytovať ubytovanie žiakom stredných škôl alebo študentom vysokých škôl a
+>
 > c) sa žiadateľ v zmluve zaviaže, že
+>
 > 1. zriadi záložné právo na internát obstaraný podľa tohto zákona v prospech fondu na zabezpečenie peňažných pohľadávok fondu vyplývajúcich z úveru a
+>
 > 2. zriadi záložné právo na internát obstaraný podľa tohto zákona v prospech fondu na zabezpečenie dodržania podmienok podľa § 14e ods. 5.
 >
-> (3)
-> Žiadateľovi podľa § 7 ods. 1 písm. g) možno podporu na obstaranie internátu podľa § 6 ods. 1 písm. i) alebo obnovu internátu podľa § 6 ods. 1 písm. j) poskytnúť, ak ide o verejnú vysokú školu.34a)
+> (3) Žiadateľovi podľa § 7 ods. 1 písm. g) možno podporu na obstaranie internátu podľa § 6 ods. 1 písm. i) alebo obnovu internátu podľa § 6 ods. 1 písm. j) poskytnúť, ak ide o verejnú vysokú školu.34a)
 >
-> (4)
-> Podporu na zateplenie internátu podľa § 6 ods. 1 písm. j) prvého bodu možno poskytnúť len vtedy, ak sú splnené podmienky podľa § 12 ods. 3 písm. d) prvého až tretieho bodu a § 13 ods. 1 a ods. 2 písm. d) a e).
+> (4) Podporu na zateplenie internátu podľa § 6 ods. 1 písm. j) prvého bodu možno poskytnúť len vtedy, ak sú splnené podmienky podľa § 12 ods. 3 písm. d) prvého až tretieho bodu a § 13 ods. 1 a ods. 2 písm. d) a e).
 >
-> (5)
-> Podporu na obstaranie toho istého internátu je možné poskytnúť iba raz.
+> (5) Podporu na obstaranie toho istého internátu je možné poskytnúť iba raz.
 >
-> (6)
-> Podporu na obstaranie internátu podľa § 6 ods. 1 písm. i) druhého bodu možno poskytnúť aj vtedy, ak žiadateľ uzavrel so zhotoviteľom zmluvu o budúcej kúpnej zmluve a kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie obstarávaného internátu.
+> (6) Podporu na obstaranie internátu podľa § 6 ods. 1 písm. i) druhého bodu možno poskytnúť aj vtedy, ak žiadateľ uzavrel so stavebníkom zmluvu o budúcej kúpnej zmluve a kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie obstarávaného internátu.
 >
-> (7)
-> Na modernizáciu internátu podľa § 6 ods. 1 písm. j) druhého bodu sa § 6 ods. 4 použije primerane.
+> (7) Na modernizáciu internátu podľa § 6 ods. 1 písm. j) druhého bodu sa § 6 ods. 4 použije primerane.
 >
-> (8)
-> Podporu na obnovu internátu podľa § 6 ods. 1 písm. j) možno poskytnúť na týmto zákonom ustanovený rozsah obnovy súčasne alebo postupne na jednej budove. Na stavebné práce realizované pri obnove internátu podľa § 6 ods. 1 písm. j), na ktoré sa už poskytla podpora podľa tohto zákona, nie je možné poskytnúť podporu opakovane.
+> (8) Podporu na obnovu internátu podľa § 6 ods. 1 písm. j) možno poskytnúť na týmto zákonom ustanovený rozsah obnovy súčasne alebo postupne na jednej budove. Na stavebné práce realizované pri obnove internátu podľa § 6 ods. 1 písm. j), na ktoré sa už poskytla podpora podľa tohto zákona, nie je možné poskytnúť podporu opakovane.
 
-Ustanovenie § 14d je štruktúrne aj obsahovo paralelné k § 14 (zariadenia sociálnych služieb) a upravuje podmienky podpory na obstaranie a obnovu internátov. Odsek 1 stanovuje kvalitatívnu podmienku súladu s požiadavkami na vnútorné prostredie budov a minimálnymi požiadavkami na ubytovacie zariadenia — ide o odkaz na technické normy upravujúce hygienické a komfortné parametre ubytovacích priestorov (svetlá výška, vetranie, osvetlenie, hygienické zariadenia).
+Ustanovenie § 14d je štruktúrne aj obsahovo paralelné k § 14 (zariadenia sociálnych služieb) a upravuje podmienky podpory na obstaranie a obnovu internátov. Odsek 1 stanovuje kvalitatívnu podmienku súladu s požiadavkami na vnútorné prostredie budov a minimálnymi požiadavkami na ubytovacie zariadenia — ide o hygienické a technické parametre ubytovacích priestorov (vetranie, osvetlenie, hygienické zariadenia a podobne).
 
-Odsek 2 zavádza kapacitné a účelové kritériá — minimálne 20 izieb v internáte a aspoň 80-percentné využitie kapacity na ubytovanie žiakov stredných škôl alebo študentov vysokých škôl. Tieto podmienky zabezpečujú, že podpora smeruje k skutočným internátom slúžiacim vzdelávacím účelom, nie k iným formám ubytovacích zariadení, ktoré by len formálne nesú označenie "internát". Písmeno c) opäť vyžaduje zriadenie dvojitého záložného práva analogicky k iným účelom podpory na nebytové budovy.
+Odsek 2 zavádza kapacitné a účelové kritériá — najmenej 20 izieb v internáte a aspoň 80 % izieb určených na ubytovanie žiakov stredných škôl alebo študentov vysokých škôl. Tieto podmienky zabezpečujú, že podpora smeruje k skutočným internátom slúžiacim vzdelávaniu, nie k iným ubytovacím zariadeniam, ktoré by označenie „internát“ niesli len formálne. Písmeno c) vyžaduje záväzok zriadiť dvojité záložné právo — na zabezpečenie pohľadávky z úveru a dodržania podmienok podľa § 14e ods. 5 (poskytovanie ubytovania počas lehoty splatnosti úveru, najmenej 30 rokov, so zákazom zmeny účelu).
 
-Odsek 3 obmedzuje okruh žiadateľov podľa § 7 ods. 1 písm. g) (zamestnávateľov) na verejné vysoké školy — súkromný zamestnávateľ teda nemôže žiadať o podporu na internát, tento účel je vyhradený špecificky pre sektor verejného vysokého školstva. Odsek 4 prepája podmienky zateplenia internátu s podmienkami zateplenia bytovej budovy podľa § 13, čím zjednocuje energetický štandard obnovy bez ohľadu na typ budovy. Odsek 5 zavádza jedinečnosť podpory na obstaranie toho istého internátu, odsek 6 poskytuje úľavu pri zmluve o budúcej kúpnej zmluve, odsek 7 odkazuje na primerané použitie definície modernizácie podľa § 6 ods. 4, a odsek 8 pripúšťa realizáciu obnovy súčasne alebo v etapách s vylúčením opakovaného financovania totožných stavebných prác — všetko sú to konštrukcie zhodné s tými, ktoré zákon používa pri zariadeniach sociálnych služieb a ubytovacích domoch, čo svedčí o zámere zákonodarcu zjednotiť právny režim podpory pre všetky typy nebytových budov určených na ubytovanie osobitných skupín užívateľov.
+Odsek 3 obmedzuje okruh žiadateľov podľa § 7 ods. 1 písm. g) (iné právnické osoby) na verejné vysoké školy — iná súkromná právnická osoba teda o podporu na internát žiadať nemôže. Odsek 4 prepája podmienky zateplenia internátu s podmienkami zateplenia bytovej budovy (§ 12 ods. 3 písm. d) prvý až tretí bod, § 13 ods. 1 a ods. 2 písm. d) a e)), čím zjednocuje energetický štandard obnovy bez ohľadu na typ budovy. Odsek 5 zavádza jedinečnosť podpory na obstaranie toho istého internátu.
+
+Odsek 6 umožňuje podporu na kúpu internátu aj na základe zmluvy o budúcej kúpnej zmluve, ak kúpna zmluva bude uzavretá najneskôr do konca decembra druhého kalendárneho roka nasledujúceho po roku uzavretia zmluvy a žiadateľ predloží právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie. Od 1. 1. 2027 musí byť zmluva o budúcej kúpnej zmluve uzavretá so „stavebníkom“ (predtým so „zhotoviteľom“); novela tým zjednotila terminológiu s § 10 ods. 13 a s ostatnými účelmi podpory — predávajúcim má byť osoba, ktorá stavbu uskutočňuje vo vlastnom mene, nie len zhotoviteľ stavebných prác. Odsek 7 odkazuje na primerané použitie vymedzenia modernizácie podľa § 6 ods. 4 a odsek 8 pripúšťa realizáciu obnovy súčasne alebo v etapách s vylúčením opakovaného financovania totožných stavebných prác — ide o konštrukcie zhodné s tými, ktoré zákon používa pri zariadeniach sociálnych služieb a ubytovacích domoch, čo svedčí o zámere zjednotiť právny režim podpory pre všetky typy budov určených na ubytovanie osobitných skupín užívateľov.
 
 ### § 14e
 
@@ -238,137 +237,144 @@ Odseky 6 a 7 upravujú nástroje vynucovania týchto obmedzení. Absolútny zák
 ### § 15
 
 **Doslovné znenie:**
-> Postup pri poskytovaní podpory
+
+> **Postup pri poskytovaní podpory**
 >
-> (1)
-> Žiadateľ predkladá fondu žiadosť o podporu (ďalej len „žiadosť“) prostredníctvom
+> (1) Žiadateľ predkladá fondu žiadosť o podporu (ďalej len „žiadosť“) prostredníctvom
+>
 > a) obce alebo mestskej časti, ktorá je sídlom okresu35) pre územný obvod podľa prílohy č. 3 (ďalej len „obec“) príslušný podľa miesta stavby, ak ide o účely podľa § 6 ods. 1 písm. a) a c) alebo
+>
 > b) okresného úradu v sídle kraja príslušného podľa miesta stavby, ak ide o účel podľa § 6 ods. 1 písm. b), d) až j).
 >
-> (2)
-> Žiadosť sa predkladá v termíne
+> (2) Žiadosť sa predkladá v termíne
+>
 > a) od 15. januára do 31. augusta príslušného kalendárneho roka, ak ide o účel podľa § 6 ods. 1 písm. a) a c),
+>
 > b) od 15. januára do 31. mája príslušného kalendárneho roka, ak ide o účel podľa § 6 ods. 1 písm. b), f) a g) pre žiadateľa podľa § 7 ods. 1 písm. b), c) a f) a žiadateľ žiada poskytnutie podpory podľa osobitného predpisu,5)
+>
 > c) od 15. januára do 31. augusta príslušného kalendárneho roka, ak ide o účel podľa § 6 ods. 1 písm. b), d) až h) pre žiadateľa podľa § 7 ods. 1 písm. b), c), f) a g),
+>
 > d) od 15. januára do 31. augusta príslušného kalendárneho roka, ak ide o účel podľa § 6 ods. 1 písm. i) a j) pre žiadateľa podľa § 7 ods. 1 písm. c) a g).
 >
-> (3)
-> Ustanovenie odseku 2 sa neuplatní na predloženie žiadosti, ktorou sa rieši odstránenie následkov živelnej udalosti podľa odseku 27.
+> (3) Ustanovenie odseku 2 sa neuplatní na predloženie žiadosti, ktorou sa rieši odstránenie následkov živelnej udalosti podľa odseku 27.
 >
-> (4)
-> Žiadosť sa predkladá
+> (4) Žiadosť sa predkladá
+>
 > a) v listinnej podobe alebo
+>
 > b) v elektronickej podobe spôsobom ustanoveným v odseku 8.
 >
-> (5)
-> Žiadosť obsahuje najmä
+> (5) Žiadosť obsahuje najmä
+>
 > a) identifikačné údaje žiadateľa,
+>
 > b) účel a požadovanú výšku podpory,
+>
 > c) údaje o stavbe,
+>
 > d) preukázanie schopnosti platenia splátok istiny požadovaného úveru a úrokov z požadovaného úveru podľa § 9 ods. 1 písm. a),
+>
 > e) návrh na zabezpečenie záväzkov podľa § 9 ods. 1 písm. b).
 >
-> (6)
-> Identifikačné údaje podľa odseku 5 písm. a) sú
+> (6) Identifikačné údaje podľa odseku 5 písm. a) sú
+>
 > a) u žiadateľa uvedeného v § 7 ods. 1 písm. a)
+>
 > 1. meno, priezvisko a rodné priezvisko,
+>
 > 2. adresa trvalého pobytu,
+>
 > 3. dátum narodenia,
+>
 > 4. rodné číslo,
+>
 > 5. štátna príslušnosť,
+>
 > 6. rodinný stav,
+>
 > b) u žiadateľa uvedeného v § 7 ods. 1 písm. b) a c)
+>
 > 1. názov obce alebo samosprávneho kraja,
+>
 > 2. adresa obecného úradu alebo úradu samosprávneho kraja,
+>
 > 3. identifikačné číslo organizácie,
+>
 > c) u žiadateľa uvedeného v § 7 ods. 1 písm. d) až g)
+>
 > 1. názov a sídlo žiadateľa,
+>
 > 2. identifikačné číslo organizácie.
 >
-> (7)
-> Návrh na zabezpečenie záväzkov podľa odseku 5 písm. e) sa preukazuje
+> (7) Návrh na zabezpečenie záväzkov podľa odseku 5 písm. e) sa preukazuje
+>
 > a) určením nehnuteľného majetku, ktorý bude predmetom záložného práva u žiadateľa uvedeného v § 7 ods. 1; ak tento majetok tvoria stavby, musia byť poistené pre prípad následkov živelných udalostí,
+>
 > b) označením bankovej záruky u žiadateľa uvedeného v § 7 ods. 1 alebo
+>
 > c) označením účtu zriadeného v banke, na ktorom je vedený fond prevádzky, údržby a opráv,36) u žiadateľa uvedeného v § 7 ods. 1 písm. d) a e), pričom predmetom záložného práva u žiadateľa uvedeného v § 7 ods. 1 písm. d) a e) budú všetky súčasné a budúce pohľadávky vrátane ich príslušenstva voči jednotlivým vlastníkom bytov a nebytových priestorov na úhradu mesačných platieb do fondu prevádzky, údržby a opráv a všetky súčasné a budúce pohľadávky vrátane ich príslušenstva na vyplatenie zostatku účtu zriadeného v banke, na ktorom je vedený fond prevádzky, údržby a opráv.
 >
-> (8)
-> Žiadateľ predkladá žiadosť v elektronickej podobe tak, že údaje podľa odseku 5 vyplní prostredníctvom formulára žiadosti zverejneného na webovom sídle fondu, ku ktorému môže pripojiť prílohy podľa osobitného predpisu36a) (ďalej len „elektronická príloha“). Pre zaevidovanie žiadosti v elektronickej podobe vrátane pripojených elektronických príloh v informačnom systéme fondu je žiadateľ povinný formulár žiadosti autorizovať kvalifikovaným elektronickým podpisom alebo kvalifikovanou elektronickou pečaťou podľa osobitného predpisu.36b) Listinné prílohy k žiadosti je žiadateľ povinný doručiť do piatich pracovných dní odo dňa odoslania formulára žiadosti spolu s dokumentom obsahujúcim jedinečný identifikátor vygenerovaný po odoslaní formulára žiadosti. Dňom predloženia žiadosti je deň doručenia listinných príloh k žiadosti.
+> (8) Žiadateľ predkladá žiadosť v elektronickej podobe tak, že údaje podľa odseku 5 vyplní prostredníctvom formulára žiadosti zverejneného na webovom sídle fondu, ku ktorému môže pripojiť prílohy podľa osobitného predpisu36a) (ďalej len „elektronická príloha“). Pre zaevidovanie žiadosti v elektronickej podobe vrátane pripojených elektronických príloh v informačnom systéme fondu je žiadateľ povinný formulár žiadosti autorizovať kvalifikovaným elektronickým podpisom alebo kvalifikovanou elektronickou pečaťou podľa osobitného predpisu.36b) Listinné prílohy k žiadosti je žiadateľ povinný doručiť do piatich pracovných dní odo dňa odoslania formulára žiadosti spolu s dokumentom obsahujúcim jedinečný identifikátor vygenerovaný po odoslaní formulára žiadosti. Dňom predloženia žiadosti je deň doručenia listinných príloh k žiadosti.
 >
-> (9)
-> Obec alebo okresný úrad v sídle kraja bezprostredne po doručení žiadosti predloženej podľa odseku 4 písm. a) zaeviduje žiadosť v informačnom systéme fondu a do 15 pracovných dní odo dňa doručenia žiadosti overí úplnosť jej náležitostí v poradí podľa doručenia žiadosti. Overenie úplnosti náležitostí žiadosti predloženej podľa odseku 4 písm. a) vyznačí zamestnanec obce alebo okresného úradu v sídle kraja odtlačkom úradnej pečiatky, podpisom a vyznačením v informačnom systéme fondu. Zhodu kópie dokladu priloženého k žiadosti s originálom dokladu môže na účely tohto zákona vyznačiť zamestnanec obce alebo okresného úradu v sídle kraja.
+> (9) Obec alebo okresný úrad v sídle kraja bezprostredne po doručení žiadosti predloženej podľa odseku 4 písm. a) zaeviduje žiadosť v informačnom systéme fondu a do 15 pracovných dní odo dňa doručenia žiadosti overí úplnosť jej náležitostí v poradí podľa doručenia žiadosti. Overenie úplnosti náležitostí žiadosti predloženej podľa odseku 4 písm. a) vyznačí zamestnanec obce alebo okresného úradu v sídle kraja odtlačkom úradnej pečiatky, podpisom a vyznačením v informačnom systéme fondu. Zhodu kópie dokladu priloženého k žiadosti s originálom dokladu môže na účely tohto zákona vyznačiť zamestnanec obce alebo okresného úradu v sídle kraja.
 >
-> (10)
-> Pri doručení žiadosti predloženej podľa odseku 4 písm. b) obec alebo okresný úrad v sídle kraja overí úplnosť náležitostí žiadosti do 15 pracovných dní odo dňa doručenia listinných príloh k žiadosti v poradí podľa doručenia žiadosti. Overenie úplnosti náležitostí žiadosti predloženej podľa odseku 4 písm. b) vyznačí zamestnanec obce alebo okresného úradu v sídle kraja v informačnom systéme fondu.
+> (10) Pri doručení žiadosti predloženej podľa odseku 4 písm. b) obec alebo okresný úrad v sídle kraja overí úplnosť náležitostí žiadosti do 15 pracovných dní odo dňa doručenia listinných príloh k žiadosti v poradí podľa doručenia žiadosti. Overenie úplnosti náležitostí žiadosti predloženej podľa odseku 4 písm. b) vyznačí zamestnanec obce alebo okresného úradu v sídle kraja v informačnom systéme fondu.
 >
-> (11)
-> Ak sú v žiadosti nedostatky, obec alebo okresný úrad v sídle kraja vyzve žiadateľa, aby v lehote do desiatich pracovných dní odo dňa doručenia písomnej výzvy odstránil nedostatky v žiadosti.
+> (11) Ak sú v žiadosti nedostatky, obec alebo okresný úrad v sídle kraja vyzve žiadateľa, aby v lehote do desiatich pracovných dní odo dňa doručenia písomnej výzvy odstránil nedostatky v žiadosti.
 >
-> (12)
-> Úplnú a overenú žiadosť obec alebo okresný úrad v sídle kraja bezodkladne odošle fondu prostredníctvom informačného systému fondu v poradí podľa doručenia úplnej žiadosti a súčasne zašle fondu
+> (12) Úplnú a overenú žiadosť obec alebo okresný úrad v sídle kraja bezodkladne odošle fondu prostredníctvom informačného systému fondu v poradí podľa doručenia úplnej žiadosti a súčasne zašle fondu
+>
 > a) overenú listinnú podobu úplnej žiadosti predloženej podľa odseku 4 písm. a) alebo
+>
 > b) listinné prílohy k úplnej žiadosti predloženej podľa odseku 4 písm. b).
 >
-> (13)
-> Žiadosť, v ktorej žiadateľ ani po výzve podľa odseku 11 neodstránil nedostatky, alebo žiadosť, ktorá nie je v súlade s týmto zákonom, obec alebo okresný úrad v sídle kraja bezodkladne vráti žiadateľovi. Formulár žiadosti a elektronické prílohy k žiadosti sa žiadateľovi nezasielajú späť.
+> (13) Žiadosť, v ktorej žiadateľ ani po výzve podľa odseku 11 neodstránil nedostatky, alebo žiadosť, ktorá nie je v súlade s týmto zákonom, obec alebo okresný úrad v sídle kraja bezodkladne vráti žiadateľovi. Formulár žiadosti a elektronické prílohy k žiadosti sa žiadateľovi nezasielajú späť.
 >
-> (14)
-> Žiadateľ, ktorému bola žiadosť vrátená podľa odseku 13, môže podať podnet na preskúmanie postupu obce alebo okresného úradu v sídle kraja. Podnet predkladá žiadateľ fondu prostredníctvom obce alebo okresného úradu v sídle kraja v lehote do desiatich pracovných dní odo dňa doručenia vrátenej žiadosti. K podnetu je žiadateľ povinný doložiť žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b), ktoré boli predmetom overovania obcou alebo okresným úradom v sídle kraja. Obec alebo okresný úrad v sídle kraja spolu s podnetom predloží fondu aj svoju spisovú dokumentáciu, ktorá bola súčasťou procesu overovania.
+> (14) Žiadateľ, ktorému bola žiadosť vrátená podľa odseku 13, môže podať podnet na preskúmanie postupu obce alebo okresného úradu v sídle kraja. Podnet predkladá žiadateľ fondu prostredníctvom obce alebo okresného úradu v sídle kraja v lehote do desiatich pracovných dní odo dňa doručenia vrátenej žiadosti. K podnetu je žiadateľ povinný doložiť žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b), ktoré boli predmetom overovania obcou alebo okresným úradom v sídle kraja. Obec alebo okresný úrad v sídle kraja spolu s podnetom predloží fondu aj svoju spisovú dokumentáciu, ktorá bola súčasťou procesu overovania.
 >
-> (15)
-> Fond preskúma v lehote do 20 pracovných dní odo dňa doručenia podnetu podľa odseku 14 postup obce alebo okresného úradu v sídle kraja a v prípade zistenia ich nesprávneho postupu zaradí žiadosť do poradia žiadostí. Ak fond nezistí nesprávny postup obce alebo okresného úradu v sídle kraja, podnet zamietne a vráti žiadateľovi žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b).
+> (15) Fond preskúma v lehote do 20 pracovných dní odo dňa doručenia podnetu podľa odseku 14 postup obce alebo okresného úradu v sídle kraja a v prípade zistenia ich nesprávneho postupu zaradí žiadosť do poradia žiadostí. Ak fond nezistí nesprávny postup obce alebo okresného úradu v sídle kraja, podnet zamietne a vráti žiadateľovi žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b).
 >
-> (16)
-> Fond vedie evidenciu žiadostí podľa účelu podpory v poradí podľa prideleného poradového čísla, ktoré vygeneruje informačný systém fondu po vyznačení overenia úplnosti náležitostí žiadosti obcou alebo okresným úradom v sídle kraja.
+> (16) Fond vedie evidenciu žiadostí podľa účelu podpory v poradí podľa prideleného poradového čísla, ktoré vygeneruje informačný systém fondu po vyznačení overenia úplnosti náležitostí žiadosti obcou alebo okresným úradom v sídle kraja.
 >
-> (17)
-> Ak má fond v rozpočte príslušného kalendárneho roku disponibilné finančné zdroje na príslušný účel podpory, v lehote do 45 pracovných dní odo dňa doručenia úplnej žiadosti a bezprostredne po jej posúdení zašle žiadateľovi rozhodnutie o výške podpory, výške úrokovej sadzby a lehote splatnosti (ďalej len „rozhodnutie“).
+> (17) Ak má fond v rozpočte príslušného kalendárneho roku disponibilné finančné zdroje na príslušný účel podpory, v lehote do 45 pracovných dní odo dňa doručenia úplnej žiadosti a bezprostredne po jej posúdení zašle žiadateľovi rozhodnutie o výške podpory, výške úrokovej sadzby a lehote splatnosti (ďalej len „rozhodnutie“).
 >
-> (18)
-> Ak v lehote do 45 pracovných dní odo dňa doručenia úplnej žiadosti fond nemá v rozpočte príslušného kalendárneho roku disponibilné finančné zdroje na príslušný účel podpory, o žiadosti rozhodne najneskôr do 31. decembra príslušného kalendárneho roka.
+> (18) Ak v lehote do 45 pracovných dní odo dňa doručenia úplnej žiadosti fond nemá v rozpočte príslušného kalendárneho roku disponibilné finančné zdroje na príslušný účel podpory, o žiadosti rozhodne najneskôr do 31. decembra príslušného kalendárneho roka.
 >
-> (19)
-> Ak je pre rozhodnutie o poskytnutí podpory nevyhnutné odstrániť nedostatky v žiadosti, fond vyzve žiadateľa, aby v primeranej lehote odstránil nedostatky v žiadosti. Fond rozhodne o poskytnutí podpory bezprostredne po odstránení nedostatkov v žiadosti.
+> (19) Ak je pre rozhodnutie o poskytnutí podpory nevyhnutné odstrániť nedostatky v žiadosti, fond vyzve žiadateľa, aby v primeranej lehote odstránil nedostatky v žiadosti. Fond rozhodne o poskytnutí podpory bezprostredne po odstránení nedostatkov v žiadosti.
 >
-> (20)
-> Na účely tohto zákona nedostatkom žiadosti sa rozumie nezrovnalosť alebo nejasnosť v žiadosti alebo jej prílohách, ktoré žiadateľ predložil so žiadosťou, alebo chýbajúca príloha k žiadosti. Za nedostatky v žiadosti sa nepovažujú zrejmé chyby v písaní alebo iné zrejmé nesprávnosti. Vysvetlenie nezrovnalosti alebo nejasnosti žiadateľ spracuje v samostatnom dokumente. Doplnenie chýbajúcej prílohy k žiadosti možno akceptovať len vtedy, ak skutočnosti preukazované touto prílohou mali právne účinky pred termínom podania žiadosti. Vysvetlením alebo doplnením chýbajúcej prílohy nemôže dôjsť k zmene účelu žiadosti.
+> (20) Na účely tohto zákona nedostatkom žiadosti sa rozumie nezrovnalosť alebo nejasnosť v žiadosti alebo jej prílohách, ktoré žiadateľ predložil so žiadosťou, alebo chýbajúca príloha k žiadosti. Za nedostatky v žiadosti sa nepovažujú zrejmé chyby v písaní alebo iné zrejmé nesprávnosti. Vysvetlenie nezrovnalosti alebo nejasnosti žiadateľ spracuje v samostatnom dokumente. Doplnenie chýbajúcej prílohy k žiadosti možno akceptovať len vtedy, ak skutočnosti preukazované touto prílohou mali právne účinky pred termínom podania žiadosti. Vysvetlením alebo doplnením chýbajúcej prílohy nemôže dôjsť k zmene účelu žiadosti.
 >
-> (21)
-> Rozhodnutie fondu o poskytnutí podpory k žiadosti doručenej neskôr ako žiadosť, ku ktorej fond vyzval žiadateľa na odstránenie nedostatkov v žiadosti, sa nepovažuje za porušenie poradia podľa odseku 16.
+> (21) Rozhodnutie fondu o poskytnutí podpory k žiadosti doručenej neskôr ako žiadosť, ku ktorej fond vyzval žiadateľa na odstránenie nedostatkov v žiadosti, sa nepovažuje za porušenie poradia podľa odseku 16.
 >
-> (22)
-> Fond rozhodne o neposkytnutí podpory a vráti žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b) vrátane rozhodnutia o neposkytnutí podpory bezodkladne žiadateľovi, ak
+> (22) Fond rozhodne o neposkytnutí podpory a žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b) vrátane rozhodnutia o neposkytnutí podpory zašle bezodkladne žiadateľovi, ak
+>
 > a) žiadosť nespĺňa podmienky ustanovené týmto zákonom alebo
+>
 > b) sú vyčerpané disponibilné finančné zdroje na príslušný účel podpory v príslušnom kalendárnom roku.
 >
-> (23)
-> O poskytnutí podpory pri žiadosti predkladanej súčasne so žiadosťou o dotáciu na rozvoj bývania podľa osobitného predpisu5) spĺňajúcej podmienky ustanovené týmto zákonom rozhodne fond až po doručení oznámenia o možnosti poskytnutia dotácie na rozvoj bývania podľa osobitného predpisu.5) Oznámenie doručí fondu ministerstvo bezodkladne.
+> (23) O poskytnutí podpory pri žiadosti predkladanej súčasne so žiadosťou o dotáciu na rozvoj bývania podľa osobitného predpisu5) spĺňajúcej podmienky ustanovené týmto zákonom rozhodne fond až po doručení oznámenia o možnosti poskytnutia dotácie na rozvoj bývania podľa osobitného predpisu.5) Oznámenie doručí fondu ministerstvo bezodkladne.
 >
-> (24)
-> Žiadateľ, ktorému nebola poskytnutá podpora podľa odseku 22 písm. a), môže podať podnet na preskúmanie postupu fondu. Podnet predkladá ministerstvu prostredníctvom fondu v lehote do desiatich pracovných dní odo dňa doručenia vrátenej žiadosti. K podnetu je žiadateľ povinný doložiť žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b), ktoré boli predmetom posudzovania žiadosti fondom. Fond spolu s podnetom predloží ministerstvu úplnú žiadosť, ktorá bola predmetom posudzovania fondom, a svoju spisovú dokumentáciu, ktorá bola súčasťou procesu posudzovania.
+> (24) Žiadateľ, ktorému nebola poskytnutá podpora podľa odseku 22 písm. a), môže podať podnet na preskúmanie postupu fondu. Podnet predkladá ministerstvu prostredníctvom fondu v lehote do desiatich pracovných dní odo dňa doručenia vrátenej žiadosti. K podnetu je žiadateľ povinný doložiť žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b), ktoré boli predmetom posudzovania žiadosti fondom. Fond spolu s podnetom predloží ministerstvu úplnú žiadosť, ktorá bola predmetom posudzovania fondom, a svoju spisovú dokumentáciu, ktorá bola súčasťou procesu posudzovania.
 >
-> (25)
-> Ministerstvo preskúma v lehote do 20 pracovných dní odo dňa doručenia podnetu podľa odseku 24 postup fondu a v prípade zistenia nesprávneho postupu vráti fondu žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b). Fond zaradí žiadosť do poradia žiadostí podľa prideleného poradového čísla podľa odseku 16. Ak ministerstvo nezistí nesprávny postup fondu, podnet zamietne a vráti žiadateľovi žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b), ak odsek 26 neustanovuje inak.
+> (25) Ministerstvo preskúma v lehote do 20 pracovných dní odo dňa doručenia podnetu podľa odseku 24 postup fondu a v prípade zistenia nesprávneho postupu vráti fondu žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b). Fond zaradí žiadosť do poradia žiadostí podľa prideleného poradového čísla podľa odseku 16. Ak ministerstvo nezistí nesprávny postup fondu, podnet zamietne a vráti žiadateľovi žiadosť predloženú podľa odseku 4 písm. a) alebo listinné prílohy k žiadosti predloženej podľa odseku 4 písm. b), ak odsek 26 neustanovuje inak.
 >
-> (26)
-> Ak ministerstvo zistí nesprávny postup fondu po 31. decembri kalendárneho roka, v ktorom sa predložila žiadosť fondu, fond postupuje podľa podmienok ustanovených týmto zákonom v čase podania žiadosti. Fond žiadosť bezodkladne opätovne posúdi mimo poradia na poskytnutie podpory podľa odseku 16.
+> (26) Ak ministerstvo zistí nesprávny postup fondu po 31. decembri kalendárneho roka, v ktorom sa predložila žiadosť fondu, fond postupuje podľa podmienok ustanovených týmto zákonom v čase podania žiadosti. Fond žiadosť bezodkladne opätovne posúdi mimo poradia na poskytnutie podpory podľa odseku 16.
 >
-> (27)
-> Minister môže udeliť výnimku z poradia na poskytnutie podpory podľa odseku 16 pre žiadosť, ktorá sa predkladá z dôvodu odstránenia následkov živelnej udalosti. Na účely tohto zákona sa živelnou udalosťou rozumie povodeň, záplava, víchrica, úder blesku, požiar, krupobitie, zosuv pôdy, zrútenie skaly alebo zemín, zosuv alebo zrútenie lavíny a zemetrasenie dosahujúce aspoň 5. stupeň medzinárodnej stupnice udávajúcej makroskopické účinky zemetrasenia.
+> (27) Minister môže udeliť výnimku z poradia na poskytnutie podpory podľa odseku 16 pre žiadosť, ktorá sa predkladá z dôvodu odstránenia následkov živelnej udalosti. Na účely tohto zákona sa živelnou udalosťou rozumie povodeň, záplava, víchrica, úder blesku, požiar, krupobitie, zosuv pôdy, zrútenie skaly alebo zemín, zosuv alebo zrútenie lavíny a zemetrasenie dosahujúce aspoň 5. stupeň medzinárodnej stupnice udávajúcej makroskopické účinky zemetrasenia.
 >
-> (28)
-> Na konanie o poskytovaní podpory sa nevzťahuje všeobecný predpis o správnom konaní.
+> (28) Na konanie o poskytovaní podpory sa nevzťahuje všeobecný predpis o správnom konaní.
 
-Ustanovenie § 15 je procesným jadrom celého zákona — upravuje kompletný priebeh administratívneho postupu od podania žiadosti až po rozhodnutie o poskytnutí alebo neposkytnutí podpory, vrátane opravných prostriedkov (podnetov) proti postupu sprostredkujúcich orgánov a fondu samotného. Odsek 1 zavádza dvojkoľajný systém sprostredkovania žiadostí — pri drobnejších, lokálne posudzovaných účeloch (obstaranie bytu podľa § 6 ods. 1 písm. a) a zateplenie podľa písm. c)) je príslušná obec (konkrétne sídlo okresu podľa prílohy č. 3, čo v praxi znižuje počet miest, kde sa žiadosti fyzicky podávajú), pri komplexnejších a kapitálovo náročnejších projektoch (nájomné byty, zariadenia sociálnych služieb, technická vybavenosť, pozemky, ubytovacie domy, internáty) je príslušný okresný úrad v sídle kraja — teda orgán s krajskou územnou pôsobnosťou a predpokladane vyššou odbornou kapacitou na posúdenie zložitejších projektov.
+Ustanovenie § 15 je procesným jadrom celého zákona — upravuje priebeh postupu od podania žiadosti až po rozhodnutie o poskytnutí alebo neposkytnutí podpory, vrátane podnetov proti postupu sprostredkujúcich orgánov a fondu samotného. Odsek 1 zavádza dvojkoľajný systém predkladania žiadostí — pri obstaraní bytu podľa § 6 ods. 1 písm. a) a obnove bytovej budovy podľa písm. c) je príslušná obec (sídlo okresu pre územný obvod podľa prílohy č. 3, prípadne mestská časť) podľa miesta stavby, pri ostatných účeloch (nájomné byty, zariadenia sociálnych služieb, technická vybavenosť, pozemky, ubytovacie domy, internáty) okresný úrad v sídle kraja — teda orgán s krajskou územnou pôsobnosťou a predpokladane vyššou odbornou kapacitou na posúdenie zložitejších projektov.
 
-Odsek 2 stanovuje diferencované lehoty na podanie žiadosti podľa účelu a typu žiadateľa — od 15. januára do 31. augusta pre bežné účely, ale s kratšou lehotou do 31. mája pre špecifickú kombináciu žiadateľov (obce, VÚC, neziskové organizácie) žiadajúcich súčasne o dotáciu na rozvoj bývania podľa osobitného predpisu. Tento skrátený termín zjavne súvisí s potrebou koordinácie s harmonogramom posudzovania dotácií podľa iného predpisu (pozri aj odsek 23), aby fond mohol o podpore rozhodnúť s poznatkom o výsledku dotačného konania. Odsek 3 vyníma zo štandardných termínov žiadosti riešiace odstránenie následkov živelnej udalosti, čo koresponduje s mimoriadnym režimom výnimky z poradia podľa odseku 27.
+Odsek 2 stanovuje diferencované termíny na podanie žiadosti podľa účelu a typu žiadateľa — spravidla od 15. januára do 31. augusta, ale s kratším termínom do 31. mája pre obce, samosprávne kraje a neziskové organizácie žiadajúce o nájomné byty, technickú vybavenosť alebo pozemok súčasne s dotáciou na rozvoj bývania podľa osobitného predpisu. Skrátený termín súvisí s potrebou koordinácie s posudzovaním dotácií (pozri odsek 23). Odsek 3 vyníma z termínov žiadosti riešiace odstránenie následkov živelnej udalosti, čo koresponduje s výnimkou z poradia podľa odseku 27.
 
-Odseky 4 až 8 upravujú formu žiadosti — listinnú alebo elektronickú — a jej povinné náležitosti, ktoré sa diferencovane odvíjajú od kategórie žiadateľa (fyzická osoba vs. obec/VÚC vs. právnická osoba podľa § 7 ods. 1 písm. d) až g)). Osobitne významný je odsek 7, ktorý upravuje spôsob preukázania zabezpečenia záväzkov — v zásade ide o zriadenie záložného práva k nehnuteľnému majetku (s poistením stavieb pre prípad živelných udalostí), bankovú záruku, alebo pri bytových domoch v spoločenstve vlastníkov/správcovi zálohu na budúce pohľadávky voči vlastníkom bytov na platby do fondu prevádzky, údržby a opráv — táto posledná konštrukcia je typická pre financovanie obnovy bytových domov, kde záložným právom nie je samotná nehnuteľnosť, ale peňažné pohľadávky správcovskej organizácie voči jednotlivým vlastníkom. Odsek 8 detailne upravuje elektronické podávanie žiadostí prostredníctvom webového formulára fondu s autorizáciou kvalifikovaným elektronickým podpisom alebo pečaťou, pričom pri kombinácii elektronickej žiadosti a listinných príloh sa za deň predloženia žiadosti považuje až deň doručenia listinných príloh — táto konštrukcia znamená, že samotné elektronické podanie ešte nezakladá poradie žiadosti, kým nie sú doručené listinné prílohy v päťdňovej lehote.
+Odseky 4 až 8 upravujú formu žiadosti — listinnú alebo elektronickú — a jej náležitosti, ktoré sa odvíjajú od kategórie žiadateľa (fyzická osoba, obec alebo samosprávny kraj, ostatní žiadatelia podľa § 7 ods. 1 písm. d) až g)). Osobitne významný je odsek 7 o preukázaní zabezpečenia záväzkov — záložné právo k nehnuteľnému majetku (stavby musia byť poistené pre prípad živelných udalostí), banková záruka alebo pri vlastníkoch bytov zastúpených spoločenstvom či správcom záložné právo k súčasným a budúcim pohľadávkam voči vlastníkom bytov a nebytových priestorov na platby do fondu prevádzky, údržby a opráv a k pohľadávke na vyplatenie zostatku príslušného bankového účtu. Táto konštrukcia je typická pre financovanie obnovy bytových domov, kde predmetom zálohu nie je samotná nehnuteľnosť, ale peňažné pohľadávky. Odsek 8 upravuje elektronické podanie prostredníctvom formulára na webovom sídle fondu s autorizáciou kvalifikovaným elektronickým podpisom alebo pečaťou; listinné prílohy treba doručiť do piatich pracovných dní a za deň predloženia žiadosti sa považuje až deň ich doručenia.
 
-Odseky 9 až 16 upravujú administratívne overovanie úplnosti žiadosti obcou alebo okresným úradom v sídle kraja (v 15-pracovnodňovej lehote), postup pri odstraňovaní nedostatkov (desaťdňová lehota na výzvu), vrátenie neúplnej alebo protizákonnej žiadosti, opravný prostriedok formou podnetu na preskúmanie postupu tohto sprostredkujúceho orgánu (predkladaný fondu v desaťdňovej lehote) a jeho posúdenie fondom v 20-pracovnodňovej lehote. Zásadný je odsek 16, ktorý zavádza princíp poradia žiadostí podľa prideleného poradového čísla generovaného informačným systémom fondu — tento princíp "kto prv prijde, ten prv berie" (v rámci limitov disponibilných zdrojov) je nosnou zásadou celého systému prideľovania podpory, pretože fond typicky nemá dostatok zdrojov na uspokojenie všetkých žiadostí v danom roku a poradie rozhoduje o tom, kto podporu skutočne dostane.
+Odseky 9 až 16 upravujú overovanie úplnosti žiadosti obcou alebo okresným úradom v sídle kraja (do 15 pracovných dní), výzvu na odstránenie nedostatkov (lehota desať pracovných dní), vrátenie neúplnej alebo nezákonnej žiadosti, podnet na preskúmanie postupu sprostredkujúceho orgánu (predkladaný fondu do desiatich pracovných dní) a jeho posúdenie fondom do 20 pracovných dní. Zásadný je odsek 16, ktorý zavádza princíp poradia žiadostí podľa poradového čísla generovaného informačným systémom fondu — zásada „kto prv príde, ten prv melie“ (v rámci disponibilných zdrojov) je nosnou zásadou prideľovania podpory, pretože fond spravidla nemá dostatok zdrojov na uspokojenie všetkých žiadostí v danom roku.
 
-Odseky 17 až 22 upravujú samotné rozhodovanie fondu — v 45-pracovnodňovej lehote pri dostatku disponibilných zdrojov, alebo najneskôr do 31. decembra príslušného roka pri ich nedostatku v čase podania (očividne s očakávaním, že zdroje sa môžu v priebehu roka uvoľniť, napríklad zrušením iných žiadostí alebo úpravou rozpočtu). Odsek 20 obsahuje dôležitú legálnu definíciu "nedostatku žiadosti" — nezrovnalosť, nejasnosť alebo chýbajúca príloha, s výslovným vylúčením zrejmých chýb v písaní z tejto kategórie, a s limitáciou doplnenia chýbajúcej prílohy len na skutočnosti, ktoré mali právne účinky už pred podaním žiadosti (čo bráni účelovému "dopĺňaniu" podmienok splnených až dodatočne po podaní žiadosti) a zákazom zmeny účelu žiadosti prostredníctvom vysvetlenia alebo doplnenia. Odsek 21 objasňuje, že poskytnutie podpory žiadosti podanej neskôr, ktorej predchádzajúca žiadosť s výzvou na odstránenie nedostatkov ešte nebola vyriešená, sa nepovažuje za porušenie poradia — ide o ochranu fondu pred obvinením z nesprávneho postupu v situáciách, keď skoršia žiadosť "čaká" na doplnenie.
+Odseky 17 až 22 upravujú rozhodovanie fondu — do 45 pracovných dní pri dostatku disponibilných zdrojov, inak najneskôr do 31. decembra príslušného roka. Odsek 20 obsahuje legálnu definíciu „nedostatku žiadosti“ — nezrovnalosť, nejasnosť alebo chýbajúca príloha, s vylúčením zrejmých chýb v písaní, s obmedzením doplnenia prílohy len na skutočnosti, ktoré mali právne účinky pred termínom podania žiadosti, a so zákazom zmeny účelu žiadosti. Odsek 21 objasňuje, že rozhodnutie o neskôr doručenej žiadosti v čase, keď skoršia žiadosť čaká na odstránenie nedostatkov, nie je porušením poradia. Podľa odseku 22 fond rozhodne o neposkytnutí podpory, ak žiadosť nespĺňa zákonné podmienky alebo sú vyčerpané disponibilné zdroje. Od 1. 1. 2027 novela formulačne upravila druhú časť tohto odseku: fond žiadosť predloženú v listinnej podobe alebo listinné prílohy k elektronickej žiadosti spolu s rozhodnutím o neposkytnutí podpory žiadateľovi bezodkladne „zašle“ (predtým „vráti“). Na lehote na podanie podnetu podľa odseku 24, ktorá plynie odo dňa doručenia zaslanej (vrátenej) žiadosti, sa tým nič nemení.
 
-Odseky 23 až 27 riešia osobitné situácie — súbeh so žiadosťou o dotáciu na rozvoj bývania (odsek 23), opravné prostriedky proti rozhodnutiu fondu o neposkytnutí podpory z dôvodu nesplnenia podmienok (podnet na ministerstvo, odseky 24 až 26) a mimoriadnu výnimku z poradia udeľovanú ministrom pre žiadosti riešiace odstránenie následkov živelnej udalosti, ktorá je v odseku 27 legálne definovaná taxatívnym výpočtom udalostí (povodeň, záplava, víchrica, blesk, požiar, krupobitie, zosuv pôdy, zrútenie skaly, lavína, zemetrasenie od 5. stupňa medzinárodnej stupnice). Napokon odsek 28 vylučuje na konanie o poskytovaní podpory všeobecný predpis o správnom konaní (Správny poriadok) — ide teda o osobitný, samostatne upravený procesný režim mimo štandardného správneho konania, čo má dôsledky napríklad pre otázku súdneho prieskumu rozhodnutí fondu, ktorý sa nemôže odvíjať od kategórií správneho poriadku, ale musí vychádzať výlučne z tohto zákona.
+Odseky 23 až 27 riešia osobitné situácie — súbeh so žiadosťou o dotáciu na rozvoj bývania, o ktorej fond rozhodne až po oznámení ministerstva o možnosti poskytnutia dotácie (odsek 23), podnet na ministerstvo proti rozhodnutiu fondu o neposkytnutí podpory pre nesplnenie podmienok a jeho vybavenie do 20 pracovných dní, vrátane opätovného posúdenia mimo poradia, ak sa nesprávny postup zistí až po skončení kalendárneho roka (odseky 24 až 26), a výnimku z poradia udeľovanú ministrom pre žiadosti riešiace odstránenie následkov živelnej udalosti, ktorú odsek 27 vymedzuje taxatívnym výpočtom (povodeň, záplava, víchrica, úder blesku, požiar, krupobitie, zosuv pôdy, zrútenie skaly alebo zemín, lavína, zemetrasenie od 5. stupňa medzinárodnej stupnice). Napokon odsek 28 vylučuje na konanie o poskytovaní podpory všeobecný predpis o správnom konaní — ide o osobitný, samostatne upravený procesný režim, čo má dôsledky aj pre otázku prieskumu rozhodnutí fondu, ktorý nemôže vychádzať z kategórií správneho poriadku, ale z tohto zákona.
 
 ### § 16
 
@@ -678,13 +684,16 @@ Prechodné ustanovenie § 23i odkladá reálnu (praktickú) účinnosť novej po
 ### § 23j
 
 **Doslovné znenie:**
-> Prechodné ustanovenie k úpravám účinným od 1. januára 2024
+
+> **Prechodné ustanovenie k úpravám účinným od 1. januára 2024**
 >
-> Podmienka podľa § 10 ods. 9 písm. d) sa použije prvýkrát na posudzovanie žiadosti predloženej od 15. januára 2027, ak prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere, ak stavebný úrad overil projekt stavby súčasne s vydaním rozhodnutia o stavebnom zámere a ak stavebník podal žiadosť o overenie projektu stavby alebo o vydanie takéhoto rozhodnutia o stavebnom zámere stavebnému úradu od 1. januára 2027.
+> Podmienka podľa § 10 ods. 9 písm. d) sa použije prvýkrát na posudzovanie žiadosti predloženej od 15. januára 2028, ak prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere, ak stavebný úrad overil projekt stavby súčasne s vydaním rozhodnutia o stavebnom zámere a ak stavebník podal žiadosť o overenie projektu stavby alebo o vydanie takéhoto rozhodnutia o stavebnom zámere stavebnému úradu od 1. januára 2028.
 
-Prechodné ustanovenie § 23j je konštrukčne obdobné § 23i, ale s výrazne dlhším odkladom reálnej aplikácie novej podmienky (§ 10 ods. 9 písm. d), týkajúcej sa žiadateľov podľa § 7 ods. 1 písm. b), c) a f) pri obstarávaní nájomných bytov) — až na žiadosti predložené od 15. januára 2027, hoci novela nadobudla účinnosť 1. januára 2024. Tento trojročný odklad je navyše podmienený komplexnou väzbou na reformu stavebného konania (zavedenie inštitútu "rozhodnutia o stavebnom zámere" a "overenia projektu stavby" stavebným úradom) — podmienka sa uplatní len vtedy, ak prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere, pričom tieto majú byť vydané/overené súčasne a na základe žiadosti stavebníka podanej stavebnému úradu až od 1. januára 2027.
+Prechodné ustanovenie § 23j je konštrukčne obdobné § 23i, ale s výrazne dlhším odkladom reálnej aplikácie novej podmienky podľa § 10 ods. 9 písm. d) — požiadavky, aby pri obstarávaní nájomných bytov žiadateľmi podľa § 7 ods. 1 písm. b), c) a f) bolo v budove s výťahom aspoň 15 % bytov navrhnutých univerzálne pre osoby so zdravotným postihnutím. Hoci novela, ktorá túto podmienku zaviedla, nadobudla účinnosť 1. januára 2024, podmienka sa použije prvýkrát až na žiadosti predložené od 15. januára 2028.
 
-Táto zložitá časová a vecná podmienenosť odráža súvis s paralelnou rekodifikáciou stavebného práva v Slovenskej republike (nový stavebný zákon zavádzajúci koncept "rozhodnutia o stavebnom zámere" namiesto tradičného územného a stavebného konania), ktorej vlastná účinnosť a nadobudnutie plnej funkčnosti nových stavebných úradov bolo opakovane posúvané. Zákonodarca tak zosúlaďuje aplikáciu novej podmienky podľa zákona o Štátnom fonde rozvoja bývania s reálnym nábehom novej stavebnej legislatívy, aby sa vyhnul kolízii medzi požiadavkami na obsah žiadosti a neexistenciou príslušných dokumentov v praxi stavebných úradov v prechodnom období.
+Od 1. 1. 2027 bol tento odklad predĺžený o ďalší rok — obe rozhodujúce hranice sa posunuli z roku 2027 na rok 2028. Podmienka sa uplatní len vtedy, ak prílohou žiadosti je právoplatne overený projekt stavby alebo právoplatné rozhodnutie o stavebnom zámere, pri ktorom stavebný úrad overil projekt stavby súčasne s jeho vydaním, a ak stavebník podal žiadosť o overenie projektu stavby alebo o vydanie takého rozhodnutia stavebnému úradu od 1. januára 2028. Pri žiadostiach predložených do 14. januára 2028, ako aj pri projektoch, ktorých overenie stavebník žiadal pred 1. januárom 2028, sa podmienka univerzálneho navrhovania podľa § 10 ods. 9 písm. d) neuplatní.
+
+Táto časová a vecná podmienenosť odráža súvis s rekodifikáciou stavebného práva v Slovenskej republike (nový stavebný zákon zavádzajúci koncept „rozhodnutia o stavebnom zámere“ a „overenia projektu stavby“ namiesto tradičného územného a stavebného konania), ktorej nábeh v praxi stavebných úradov je postupný. Zákonodarca tak zosúlaďuje aplikáciu novej podmienky s reálnym fungovaním novej stavebnej legislatívy, aby sa vyhol kolízii medzi požiadavkami na obsah žiadosti a dostupnosťou príslušných dokumentov, a zároveň dáva stavebníkom a projektantom dostatočný čas na zapracovanie požiadaviek univerzálneho navrhovania do projektovej dokumentácie.
 
 ### § 23k
 

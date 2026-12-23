@@ -283,55 +283,64 @@ Modernizácia a zateplenie bytového domu (odsek 5) sú prístupné najširšiem
 ### § 8
 
 **Doslovné znenie:**
-> Forma a výška podpory
+
+> **Forma a výška podpory**
 >
-> (1)
-> Podpora sa poskytuje vo forme úveru s lehotou splatnosti najviac 40 rokov a v rozsahu najviac 100 % obstarávacích nákladov, a to najviac
+> (1) Podpora sa poskytuje vo forme úveru s lehotou splatnosti najviac 40 rokov a v rozsahu najviac 100 % obstarávacích nákladov, a to najviac
+>
 > a) 200 000 eur na byt, ak ide o obstaranie bytu podľa § 6 ods. 1 písm. a),
-> b) 3 000 eur na 1 m² podlahovej plochy bytu, ak ide o obstaranie nájomného bytu podľa § 6 ods. 1 písm. b),
-> c) 2 000 eur na 1 m² podlahovej plochy bytu,15) ak ide o modernizáciu bytového domu podľa § 6 ods. 1 písm. c) prvého bodu alebo odstránenie systémovej poruchy bytového domu podľa § 6 ods. 1 písm. c) druhého bodu,
-> d) 400 eur na 1 m² podlahovej plochy bytu, ak ide o zateplenie bytovej budovy podľa § 6 ods. 1 písm. c) tretieho bodu,
-> e) 2 500 eur na 1 m² podlahovej plochy obytnej miestnosti, príslušenstva obytných miestností, spoločných priestorov zariadenia sociálnych služieb vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o obstaranie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d),
-> f) 400 eur na 1 m² podlahovej plochy obytnej miestnosti, príslušenstva obytných miestností, spoločných priestorov zariadenia sociálnych služieb vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o zateplenie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) prvého bodu,
-> g) 1 600 eur na 1 m² podlahovej plochy obytnej miestnosti, príslušenstva obytných miestností, spoločných priestorov zariadenia sociálnych služieb vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o modernizáciu zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) druhého bodu,
-> h) 12 000 eur na jeden obstarávaný nájomný byt, jednu obytnú miestnosť, jednu obstarávanú ubytovaciu bunku alebo na jednu obstarávanú izbu, ak ide o obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f),
+>
+> b) 3 000 eur na 1 m2 podlahovej plochy bytu, ak ide o obstaranie nájomného bytu podľa § 6 ods. 1 písm. b),
+>
+> c) 2 000 eur na 1 m2 podlahovej plochy bytu,15) ak ide o modernizáciu bytového domu podľa § 6 ods. 1 písm. c) prvého bodu alebo odstránenie systémovej poruchy bytového domu podľa § 6 ods. 1 písm. c) druhého bodu,
+>
+> d) 400 eur na 1 m2 podlahovej plochy bytu, ak ide o zateplenie bytovej budovy podľa § 6 ods. 1 písm. c) tretieho bodu,
+>
+> e) 2 500 eur na 1 m2 podlahovej plochy obytnej miestnosti, príslušenstva obytných miestností, spoločných priestorov zariadenia sociálnych služieb vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o obstaranie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d),
+>
+> f) 400 eur na 1 m2 podlahovej plochy obytnej miestnosti, príslušenstva obytných miestností, spoločných priestorov zariadenia sociálnych služieb vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o zateplenie zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) prvého bodu,
+>
+> g) 1 600 eur na 1 m2 podlahovej plochy obytnej miestnosti, príslušenstva obytných miestností, spoločných priestorov zariadenia sociálnych služieb vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o modernizáciu zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) druhého bodu,
+>
+> h) 30 000 eur na jeden obstarávaný nájomný byt, jednu obytnú miestnosť, jednu obstarávanú ubytovaciu bunku alebo na jednu obstarávanú izbu, ak ide o obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f),
+>
 > i) 17 000 eur na jeden obstarávaný nájomný byt, jednu obytnú miestnosť, jednu obstarávanú ubytovaciu bunku alebo na jednu obstarávanú izbu, ak ide o kúpu pozemku podľa § 6 ods. 1 písm. g),
-> j) 2 500 eur na 1 m² podlahovej plochy ubytovacej bunky, ak ide o obstaranie ubytovacieho domu podľa § 6 ods. 1 písm. h),
-> k) 2 500 eur na 1 m² podlahovej plochy izby, príslušenstva izby, spoločných priestorov internátu vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o obstaranie internátu podľa § 6 ods. 1 písm. i),
-> l) 400 eur na 1 m² podlahovej plochy izby, príslušenstva izby, spoločných priestorov internátu vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o zateplenie internátu podľa § 6 ods. 1 písm. j) prvého bodu,
-> m) 1 600 eur na 1 m² podlahovej plochy izby, príslušenstva izby, spoločných priestorov internátu vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o modernizáciu internátu podľa § 6 ods. 1 písm. j) druhého bodu.
 >
-> (2)
-> Suma úveru vypočítaná podľa odseku 1 sa zaokrúhli na celé desiatky eur smerom nadol.
+> j) 2 500 eur na 1 m2 podlahovej plochy ubytovacej bunky, ak ide o obstaranie ubytovacieho domu podľa § 6 ods. 1 písm. h),
 >
-> (3)
-> Obstarávacím nákladom obstarania bytu podľa § 6 ods. 1 písm. a) prvého bodu, obstarania nájomného bytu podľa § 6 ods. 1 písm. b) prvého bodu, tretieho bodu a štvrtého bodu, obstarania zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) prvého bodu, obstarania technickej vybavenosti podľa § 6 ods. 1 písm. f) prvého bodu, obstarania ubytovacieho domu podľa § 6 ods. 1 písm. h) prvého bodu a obstarania internátu podľa § 6 ods. 1 písm. i) prvého bodu sú všetky náklady vynaložené na uskutočnenie stavby. Do obstarávacieho nákladu podľa prvej vety je možné započítať cenu projektovej dokumentácie, ak osobitný predpis neustanovuje inak.15b) Cena pozemku a nebytového priestoru s výnimkou nebytového priestoru podľa osobitného predpisu15ba) sa do obstarávacieho nákladu nezapočíta. Do obstarávacieho nákladu obstarania technickej vybavenosti podľa § 6 ods. 1 písm. f) prvého bodu sa nezapočítajú ani náklady na vodovodnú prípojku alebo kanalizačnú prípojku, ak sú tieto náklady zahrnuté v obstarávacom náklade obstarania nájomného bytu podľa § 6 ods. 1 písm. b), obstarania zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d), obstarania ubytovacieho domu podľa § 6 ods. 1 písm. h) alebo obstarania internátu podľa § 6 ods. 1 písm. i).
+> k) 2 500 eur na 1 m2 podlahovej plochy izby, príslušenstva izby, spoločných priestorov internátu vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o obstaranie internátu podľa § 6 ods. 1 písm. i),
 >
-> (4)
-> Obstarávacím nákladom obstarania bytu podľa § 6 ods. 1 písm. a) druhého bodu, obstarania nájomného bytu podľa § 6 ods. 1 písm. b) druhého bodu, obstarania zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) druhého bodu, obstarania ubytovacieho domu podľa § 6 ods. 1 písm. h) druhého bodu a obstarania internátu podľa § 6 ods. 1 písm. i) druhého bodu je cena dohodnutá v kúpnej zmluve alebo v zmluve o budúcej kúpnej zmluve. Cena pozemku sa pri obstaraní nájomného bytu podľa § 6 ods. 1 písm. b) druhého bodu, obstaraní zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) druhého bodu, obstaraní ubytovacieho domu podľa § 6 ods. 1 písm. h) druhého bodu a obstaraní internátu podľa § 6 ods. 1 písm. i) druhého bodu do obstarávacieho nákladu nezapočíta. Cena nebytového priestoru s výnimkou nebytového priestoru podľa osobitného predpisu15ba) sa do obstarávacieho nákladu obstarania bytu, obstarania nájomného bytu, obstarania zariadenia sociálnych služieb, obstarania ubytovacieho domu a obstarania internátu nezapočíta.
+> l) 400 eur na 1 m2 podlahovej plochy izby, príslušenstva izby, spoločných priestorov internátu vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o zateplenie internátu podľa § 6 ods. 1 písm. j) prvého bodu,
 >
-> (5)
-> Obstarávacím nákladom obnovy bytovej budovy podľa § 6 ods. 1 písm. c), obnovy zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) a obnovy internátu podľa § 6 ods. 1 písm. j) je cena zhotovenia stavby. Do obstarávacieho nákladu podľa prvej vety je možné započítať cenu projektovej dokumentácie, cenu odborného posudku preukazujúceho existenciu systémovej poruchy a projektového energetického hodnotenia bytovej budovy. Do obstarávacieho nákladu podľa prvej vety sa nezapočíta cena obnovy nebytového priestoru okrem garáží a garážových stojísk v bytovej budove.
+> m) 1 600 eur na 1 m2 podlahovej plochy izby, príslušenstva izby, spoločných priestorov internátu vrátane podlahovej plochy na umiestnenie spoločného zariadenia, ak ide o modernizáciu internátu podľa § 6 ods. 1 písm. j) druhého bodu.
 >
-> (6)
-> Obstarávacím nákladom obstarania technickej vybavenosti podľa § 6 ods. 1 písm. f) druhého bodu je cena dohodnutá v kúpnej zmluve alebo v zmluve o budúcej kúpnej zmluve. Cena pozemku sa do obstarávacieho nákladu obstarania technickej vybavenosti nezapočíta. Do obstarávacieho nákladu obstarania technickej vybavenosti podľa § 6 ods. 1 písm. f) druhého bodu sa nezapočítajú ani náklady na vodovodnú prípojku alebo kanalizačnú prípojku, ak sú tieto náklady zahrnuté v obstarávacom náklade obstarania nájomného bytu podľa § 6 ods. 1 písm. b).
+> (2) Suma úveru vypočítaná podľa odseku 1 sa zaokrúhli na celé desiatky eur smerom nadol.
 >
-> (7)
-> Obstarávacím nákladom kúpy pozemku podľa § 6 ods. 1 písm. g) je cena dohodnutá v kúpnej zmluve alebo v zmluve o budúcej kúpnej zmluve.
+> (3) Obstarávacím nákladom obstarania bytu podľa § 6 ods. 1 písm. a) prvého bodu, obstarania nájomného bytu podľa § 6 ods. 1 písm. b) prvého bodu, tretieho bodu a štvrtého bodu, obstarania zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) prvého bodu, obstarania technickej vybavenosti podľa § 6 ods. 1 písm. f) prvého bodu, obstarania ubytovacieho domu podľa § 6 ods. 1 písm. h) prvého bodu a obstarania internátu podľa § 6 ods. 1 písm. i) prvého bodu sú všetky náklady vynaložené na uskutočnenie stavby. Do obstarávacieho nákladu podľa prvej vety je možné započítať cenu projektovej dokumentácie, ak osobitný predpis neustanovuje inak.15b) Cena pozemku a nebytového priestoru s výnimkou nebytového priestoru podľa osobitného predpisu15ba) sa do obstarávacieho nákladu nezapočíta. Do obstarávacieho nákladu obstarania technickej vybavenosti podľa § 6 ods. 1 písm. f) prvého bodu sa nezapočítajú ani náklady na vodovodnú prípojku alebo kanalizačnú prípojku, ak sú tieto náklady zahrnuté v obstarávacom náklade obstarania nájomného bytu podľa § 6 ods. 1 písm. b), obstarania zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d), obstarania ubytovacieho domu podľa § 6 ods. 1 písm. h) alebo obstarania internátu podľa § 6 ods. 1 písm. i).
 >
-> (8)
-> Obstarávacím nákladom podľa odsekov 3 až 7 sa rozumie cena vrátane dane z pridanej hodnoty.15c)
+> (4) Obstarávacím nákladom obstarania bytu podľa § 6 ods. 1 písm. a) druhého bodu, obstarania nájomného bytu podľa § 6 ods. 1 písm. b) druhého bodu, obstarania zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) druhého bodu, obstarania ubytovacieho domu podľa § 6 ods. 1 písm. h) druhého bodu a obstarania internátu podľa § 6 ods. 1 písm. i) druhého bodu je cena dohodnutá v kúpnej zmluve alebo v zmluve o budúcej kúpnej zmluve. Cena pozemku sa pri obstaraní nájomného bytu podľa § 6 ods. 1 písm. b) druhého bodu, obstaraní zariadenia sociálnych služieb podľa § 6 ods. 1 písm. d) druhého bodu, obstaraní ubytovacieho domu podľa § 6 ods. 1 písm. h) druhého bodu a obstaraní internátu podľa § 6 ods. 1 písm. i) druhého bodu do obstarávacieho nákladu nezapočíta. Cena nebytového priestoru s výnimkou nebytového priestoru podľa osobitného predpisu15ba) sa do obstarávacieho nákladu obstarania bytu, obstarania nájomného bytu, obstarania zariadenia sociálnych služieb, obstarania ubytovacieho domu a obstarania internátu nezapočíta.
 >
-> (9)
-> Do obstarávacieho nákladu zateplenia bytovej budovy podľa § 6 ods. 1 písm. c) tretieho bodu, obnovy zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e), obnovy internátu podľa § 6 ods. 1 písm. j) alebo výmeny spoločných rozvodov plynu, elektriny, kanalizácie, vody, vzduchotechniky a tepla v bytovom dome podľa § 6 ods. 4 písm. b) sa môže započítať aj cena za realizáciu vodozádržných opatrení a vybudovanie vonkajších tieniacich prvkov.
+> (5) Obstarávacím nákladom obnovy bytovej budovy podľa § 6 ods. 1 písm. c), obnovy zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e) a obnovy internátu podľa § 6 ods. 1 písm. j) je cena zhotovenia stavby. Do obstarávacieho nákladu podľa prvej vety je možné započítať cenu projektovej dokumentácie, cenu odborného posudku preukazujúceho existenciu systémovej poruchy a projektového energetického hodnotenia bytovej budovy. Do obstarávacieho nákladu podľa prvej vety sa nezapočíta cena obnovy nebytového priestoru a k nemu prislúchajúcemu spoluvlastníckemu podielu na spoločných častiach a spoločných zariadeniach bytového domu okrem garáží a garážových stojísk v bytovej budove.
+>
+> (6) Obstarávacím nákladom obstarania technickej vybavenosti podľa § 6 ods. 1 písm. f) druhého bodu je cena dohodnutá v kúpnej zmluve alebo v zmluve o budúcej kúpnej zmluve. Cena pozemku sa do obstarávacieho nákladu obstarania technickej vybavenosti nezapočíta. Do obstarávacieho nákladu obstarania technickej vybavenosti podľa § 6 ods. 1 písm. f) druhého bodu sa nezapočítajú ani náklady na vodovodnú prípojku alebo kanalizačnú prípojku, ak sú tieto náklady zahrnuté v obstarávacom náklade obstarania nájomného bytu podľa § 6 ods. 1 písm. b).
+>
+> (7) Obstarávacím nákladom kúpy pozemku podľa § 6 ods. 1 písm. g) je cena dohodnutá v kúpnej zmluve alebo v zmluve o budúcej kúpnej zmluve.
+>
+> (8) Obstarávacím nákladom podľa odsekov 3 až 7 sa rozumie cena vrátane dane z pridanej hodnoty.15c)
+>
+> (9) Do obstarávacieho nákladu zateplenia bytovej budovy podľa § 6 ods. 1 písm. c) tretieho bodu, obnovy zariadenia sociálnych služieb podľa § 6 ods. 1 písm. e), obnovy internátu podľa § 6 ods. 1 písm. j) alebo výmeny spoločných rozvodov plynu, elektriny, kanalizácie, vody, vzduchotechniky a tepla v bytovom dome podľa § 6 ods. 4 písm. b) sa môže započítať aj cena za realizáciu vodozádržných opatrení a vybudovanie vonkajších tieniacich prvkov.
 
-Ustanovenie určuje formu podpory (výlučne úver, nie priama dotácia či grant) a limity jej výšky. Odsek 1 stanovuje maximálnu lehotu splatnosti 40 rokov a maximálny rozsah krytia obstarávacích nákladov 100 %, pričom pre každý účel podpory podľa § 6 zavádza samostatný sadzbový limit — buď paušálnu sumu na jednotku (byt, nájomný byt, obytnú miestnosť, ubytovaciu bunku, izbu), alebo sumu na meter štvorcový podlahovej plochy. Sadzby sú diferencované podľa typu účelu (výstavba/kúpa bytu do 200 000 eur, nájomný byt 3 000 eur/m², modernizácia a odstránenie systémovej poruchy 2 000 eur/m², zateplenie 400 eur/m² a podobne pre zariadenia sociálnych služieb, ubytovacie domy a internáty), čo odráža rozdielnu nákladovosť jednotlivých typov investícií — novostavba je logicky nákladnejšia než zateplenie existujúcej budovy.
+Ustanovenie určuje formu podpory (výlučne úver, nie priama dotácia či grant) a limity jej výšky. Odsek 1 stanovuje maximálnu lehotu splatnosti 40 rokov a maximálny rozsah krytia obstarávacích nákladov 100 %, pričom pre každý účel podpory podľa § 6 zavádza samostatný sadzbový limit — buď paušálnu sumu na jednotku (byt, nájomný byt, obytnú miestnosť, ubytovaciu bunku, izbu), alebo sumu na meter štvorcový podlahovej plochy. Sadzby sú diferencované podľa typu účelu (obstaranie bytu do 200 000 eur na byt, nájomný byt 3 000 eur/m², modernizácia a odstránenie systémovej poruchy 2 000 eur/m², zateplenie 400 eur/m², obstaranie zariadenia sociálnych služieb a internátu 2 500 eur/m², ich modernizácia 1 600 eur/m² a zateplenie 400 eur/m², obstaranie ubytovacieho domu 2 500 eur/m² podlahovej plochy ubytovacej bunky), čo odráža rozdielnu nákladovosť jednotlivých typov investícií — novostavba je logicky nákladnejšia než zateplenie existujúcej budovy.
 
-Odsek 2 stanovuje technické pravidlo zaokrúhľovania vypočítanej sumy úveru nadol na celé desiatky eur, čím sa zjednodušuje administrácia a vylučujú sa spory o haliere. Odseky 3 až 9 tvoria komplexný súbor pravidiel na vymedzenie obstarávacieho nákladu — základu, z ktorého sa výška úveru odvodzuje. Pri novostavbe (odsek 3) ide o všetky náklady vynaložené na uskutočnenie stavby vrátane (za určených podmienok) ceny projektovej dokumentácie, ale s vylúčením ceny pozemku a nebytového priestoru (s výjimkou garáží a garážových stojísk pri obnove podľa odseku 5). Pri kúpe hotovej stavby (odsek 4) je rozhodujúca zmluvná cena dohodnutá v kúpnej zmluve alebo zmluve o budúcej kúpnej zmluve, opäť s vylúčením ceny pozemku a nebytových priestorov. Pri obnove (odsek 5) je základom cena zhotovenia stavby, do ktorej možno započítať aj cenu projektovej dokumentácie, odborného posudku o systémovej poruche a energetického hodnotenia budovy.
+Od 1. 1. 2027 sa podstatne zvýšil limit podpory na obstaranie technickej vybavenosti podľa § 6 ods. 1 písm. f) — podľa odseku 1 písm. h) je ním teraz 30 000 eur (predtým 12 000 eur) na jeden obstarávaný nájomný byt, jednu obytnú miestnosť, jednu obstarávanú ubytovaciu bunku alebo jednu obstarávanú izbu. Zvýšenie zohľadňuje rast nákladov na budovanie komunikácií, parkovísk a inžinierskych sietí, ktoré podmieňujú užívanie hlavnej stavby (pozri § 14a). Limit na kúpu pozemku podľa písmena i) zostal 17 000 eur na jednotku.
 
-Toto dôsledné vylučovanie ceny pozemku a nebytových priestorov z obstarávacieho nákladu (s výnimkami definovanými osobitným predpisom a garážami pri obnove) má zabrániť tomu, aby sa štátna podpora prostredníctvom fondu nepriamo premietla do financovania pozemkových transakcií alebo komerčných nebytových priestorov, ktoré nie sú účelom zákona. Odsek 8 zjednocuje výklad pojmu obstarávací náklad tak, že ide vždy o cenu vrátane dane z pridanej hodnoty — teda o skutočnú (hrubú) cenu, ktorú žiadateľ reálne uhrádza. Odsek 9 napokon umožňuje pri zateplení a niektorých typoch obnovy započítať do obstarávacieho nákladu aj náklady na vodozádržné opatrenia a vonkajšie tieniace prvky, čím zákon reflektuje aktuálne požiadavky adaptácie budov na klimatickú zmenu (zadržiavanie dažďovej vody, ochrana pred prehrievaním).
+Odsek 2 stanovuje technické pravidlo zaokrúhľovania vypočítanej sumy úveru nadol na celé desiatky eur, čím sa zjednodušuje administrácia. Odseky 3 až 9 tvoria komplexný súbor pravidiel na vymedzenie obstarávacieho nákladu — základu, z ktorého sa výška úveru odvodzuje. Pri výstavbe (odsek 3) ide o všetky náklady vynaložené na uskutočnenie stavby vrátane ceny projektovej dokumentácie (ak osobitný predpis neustanovuje inak), ale s vylúčením ceny pozemku a nebytového priestoru s výnimkou nebytového priestoru podľa osobitného predpisu (§ 8 ods. 16 zákona č. 443/2010 Z. z.). Pri kúpe (odsek 4) je rozhodujúca cena dohodnutá v kúpnej zmluve alebo zmluve o budúcej kúpnej zmluve, opäť s vylúčením ceny pozemku a nebytových priestorov. Pri obnove (odsek 5) je základom cena zhotovenia stavby, do ktorej možno započítať aj cenu projektovej dokumentácie, odborného posudku o systémovej poruche a projektového energetického hodnotenia budovy.
 
-Za § 8 zákon zaraďuje spoločný nadpis oddielu „Podmienky a postup pri poskytovaní podpory“, ktorým sa otvára rozsiahla časť zákona upravujúca konanie a hmotnoprávne podmienky poskytnutia podpory pre jednotlivé účely — nasledujúce ustanovenia § 9 až § 12 (a ďalšie mimo tejto kapitoly) tento nadpis vecne naplňujú.
+Novela s účinnosťou od 1. 1. 2027 spresnila tretiu vetu odseku 5: z obstarávacieho nákladu obnovy sa nezapočíta nielen cena obnovy samotného nebytového priestoru, ale aj cena obnovy pripadajúca na k nemu prislúchajúci spoluvlastnícky podiel na spoločných častiach a spoločných zariadeniach bytového domu. Pri obnove bytového domu (napríklad zateplení obvodového plášťa alebo výmene spoločných rozvodov) sa teda náklady musia pomerne rozdeliť a podiel zodpovedajúci nebytovým priestorom z úverovaného základu vypadne. Výnimka pre garáže a garážové stojiská v bytovej budove zostáva zachovaná — ich podiel (vrátane podielu na spoločných častiach) sa do obstarávacieho nákladu započítať môže.
+
+Toto dôsledné vylučovanie ceny pozemku a nebytových priestorov z obstarávacieho nákladu má zabrániť tomu, aby sa štátna podpora prostredníctvom fondu nepriamo premietla do financovania pozemkových transakcií alebo komerčných nebytových priestorov, ktoré nie sú účelom zákona. Odsek 8 zjednocuje výklad pojmu obstarávací náklad tak, že ide vždy o cenu vrátane dane z pridanej hodnoty — teda o skutočnú (hrubú) cenu, ktorú žiadateľ reálne uhrádza. Odsek 9 napokon umožňuje pri zateplení a niektorých typoch obnovy započítať do obstarávacieho nákladu aj náklady na vodozádržné opatrenia a vonkajšie tieniace prvky, čím zákon reflektuje požiadavky adaptácie budov na zmenu klímy (zadržiavanie dažďovej vody, ochrana pred prehrievaním).
+
+Za § 8 zákon zaraďuje spoločný nadpis „Podmienky a postup pri poskytovaní podpory“, ktorým sa otvára rozsiahla časť zákona upravujúca konanie a hmotnoprávne podmienky poskytnutia podpory pre jednotlivé účely — nasledujúce ustanovenia § 9 až § 12 (a ďalšie mimo tejto kapitoly) tento nadpis vecne napĺňajú.
 
 ### § 9
 
@@ -404,114 +413,140 @@ Odsek 13 upravuje mechanizmus automatizovaného overovania príjmových údajov 
 ### § 10
 
 **Doslovné znenie:**
-> Podmienky poskytnutia podpory na obstaranie bytu a na obstaranie nájomného bytu
+
+> **Podmienky poskytnutia podpory na obstaranie bytu a na obstaranie nájomného bytu**
 >
-> (1)
-> Podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) a obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) možno poskytnúť len vtedy, ak
-> a) podlahová plocha bytu15) v bytovom dome16a) alebo v polyfunkčnom dome neprevyšuje 80 m²,
-> b) podlahová plocha bytových a iných priestorov v rodinnom dome prislúchajúca k jednému bytu neprevyšuje 120 m² a viac ako polovica z tejto podlahovej plochy je určená na bývanie.
+> (1) Podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) a obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) možno poskytnúť len vtedy, ak
 >
-> (2)
-> Podlahovú plochu bytu podľa odseku 1 možno zvýšiť najviac o 10 %, ak ide o byt, ktorý je
+> a) podlahová plocha bytu15) v bytovom dome16a) alebo v polyfunkčnom dome neprevyšuje 80 m2,
+>
+> b) podlahová plocha bytových a iných priestorov v rodinnom dome prislúchajúca k jednému bytu neprevyšuje 120 m2 a viac ako polovica z tejto podlahovej plochy je určená na bývanie.
+>
+> (2) Podlahovú plochu bytu podľa odseku 1 možno zvýšiť najviac o 10 %, ak ide o byt, ktorý je
+>
 > a) stavebne určený na bývanie fyzickej osoby so zdravotným postihnutím uvedeným v prílohe č. 1, alebo
+>
 > b) národnou kultúrnou pamiatkou alebo sa nachádza v lokalitách zapísaných v Zozname svetového dedičstva.
 >
-> (3)
-> Do podlahovej plochy bytu podľa odseku 1 písm. b) sa nezapočíta podlahová plocha
-> a) podkrovného priestoru, ak jeho podchodná výška vymedzená konštrukciou krovu nepresahuje 1 800 mm,
-> b) balkóna, lodžie a terasy a
-> c) garáže do 25 m².
+> (3) Do podlahovej plochy bytu podľa odseku 1 písm. b) sa nezapočíta podlahová plocha
 >
-> (4)
-> Žiadateľovi podľa § 7 ods. 1 písm. a) možno podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) poskytnúť, ak ide o
+> a) podkrovného priestoru, ak jeho podchodná výška vymedzená konštrukciou krovu nepresahuje 1 800 mm,
+>
+> b) balkóna, lodžie a terasy a
+>
+> c) garáže do 25 m2.
+>
+> (4) Žiadateľovi podľa § 7 ods. 1 písm. a) možno podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) poskytnúť, ak ide o
+>
 > a) manželov, ktorých vek v deň podania žiadosti nepresiahne 35 rokov; podmienku veku musí spĺňať každý z manželov,
+>
 > b) manželov s maloletým dieťaťom vo veku najviac šesť rokov žijúceho s nimi v domácnosti17) alebo rodičov maloletého dieťaťa vo veku najviac šesť rokov žijúceho s nimi v domácnosti,17)
-> c) člena domácnosti,17) ktorej členom je aj fyzická osoba s ťažkým zdravotným postihnutím podľa osobitného predpisu, žijúceho v spoločnej domácnosti aspoň jeden rok a zabezpečujúceho bývanie tejto fyzickej osobe s ťažkým zdravotným postihnutím, alebo fyzickú osobu s ťažkým zdravotným postihnutím podľa osobitného predpisu,
+>
+> c) člena domácnosti,17) ktorej členom je aj fyzická osoba s ťažkým zdravotným postihnutím podľa osobitného predpisu, žijúceho v spoločnej domácnosti aspoň jeden rok pred podaním žiadosti a zabezpečujúceho bývanie tejto fyzickej osobe s ťažkým zdravotným postihnutím a v obstarávanom byte budú mať obaja trvalý pobyt, alebo fyzickú osobu s ťažkým zdravotným postihnutím podľa osobitného predpisu,
+>
 > d) fyzickú osobu, pre ktorú boli vykonávané opatrenia pobytovou formou na základe rozhodnutia súdu v centre pre deti a rodiny, fyzickú osobu, ktorej skončila ústavná starostlivosť v domove sociálnych služieb pre deti, fyzickú osobu, ktorej skončilo poskytovanie sociálnej služby v zariadení sociálnych služieb s celoročnou pobytovou formou, alebo fyzickú osobu, ktorej zanikla pestúnska starostlivosť, náhradná osobná starostlivosť alebo osobná starostlivosť poručníka (ďalej len „osoba po skončení starostlivosti“), ktorá v deň podania žiadosti nepresiahne vek 35 rokov, alebo osobu po skončení starostlivosti s maloletým dieťaťom vo veku najviac tri roky alebo najviac päť rokov, ak ide o dieťa, ktoré si osoba po skončení starostlivosti osvojila; v prípade manželov musí podmienku veku spĺňať každý z manželov,
+>
 > e) osamelého rodiča s nezaopatreným dieťaťom vo veku najviac 15 rokov alebo osamelú fyzickú osobu, ktorej bolo dieťa zverené do starostlivosti nahrádzajúcej starostlivosť rodičov, ak sa osobne stará o dieťa vo veku najviac 15 rokov.
 >
-> (5)
-> Žiadateľovi podľa odseku 4 možno poskytnúť podporu len vtedy, ak mesačný príjem žiadateľa a osôb, ktorých príjmy sa posudzujú spoločne podľa osobitného predpisu,19) neprevyšuje päťnásobok sumy životného minima20) vypočítaného pre žiadateľa a osoby, ktorých príjmy sa posudzujú spoločne. Mesačný príjem sa vypočíta z príjmu21) za predchádzajúci kalendárny rok ako podiel tohto príjmu a príslušného počtu mesiacov, za ktoré tento príjem patril. Ak žiadateľom podľa odseku 4 písm. c) je člen domácnosti, ktorej členom je aj fyzická osoba s ťažkým zdravotným postihnutím a táto nepatrí do okruhu spoločne posudzovaných osôb podľa osobitného predpisu,19) pri výpočte príjmu žiadateľa a s ním spoločne posudzovaných osôb sa fyzická osoba s ťažkým zdravotným postihnutím považuje za ďalšiu spoločne posudzovanú plnoletú fyzickú osobu.
+> (5) Žiadateľovi podľa odseku 4 možno poskytnúť podporu len vtedy, ak mesačný príjem žiadateľa a osôb, ktorých príjmy sa posudzujú spoločne podľa osobitného predpisu,19) neprevyšuje päťnásobok sumy životného minima20) vypočítaného pre žiadateľa a osoby, ktorých príjmy sa posudzujú spoločne. Mesačný príjem sa vypočíta z príjmu21) za predchádzajúci kalendárny rok ako podiel tohto príjmu a príslušného počtu mesiacov, za ktoré tento príjem patril. Ak žiadateľom podľa odseku 4 písm. c) je člen domácnosti, ktorej členom je aj fyzická osoba s ťažkým zdravotným postihnutím a táto nepatrí do okruhu spoločne posudzovaných osôb podľa osobitného predpisu,19) pri výpočte príjmu žiadateľa a s ním spoločne posudzovaných osôb sa fyzická osoba s ťažkým zdravotným postihnutím považuje za ďalšiu spoločne posudzovanú plnoletú fyzickú osobu.
 >
-> (6)
-> Žiadateľovi podľa § 7 ods. 1 písm. a) možno počas platnosti zmluvy na obstaranie bytu podľa § 6 ods. 1 písm. a) odpustiť 2 000 eur z úveru poskytnutého podľa § 8 ods. 1 písm. a), ak
+> (6) Žiadateľovi podľa § 7 ods. 1 písm. a) možno počas platnosti zmluvy na obstaranie bytu podľa § 6 ods. 1 písm. a) odpustiť 2 000 eur z úveru poskytnutého podľa § 8 ods. 1 písm. a), ak
+>
 > a) sa mu narodilo dieťa, ktoré s ním žije v spoločnej domácnosti a dožilo sa jedného roku veku, alebo si osvojil dieťa, ktoré s ním žije v spoločnej domácnosti aspoň jeden rok,
+>
 > b) písomne požiada fond o odpustenie časti úveru najneskôr do jedného roku po vzniku nároku na odpustenie časti úveru a
+>
 > c) dodržiava podmienky dohodnuté v zmluve a ku dňu podania žiadosti podľa písmena b) má splnené záväzky voči fondu.
 >
-> (7)
-> Ak ku dňu podania žiadosti podľa odseku 6 je zostatok úveru nižší ako 2 000 eur, možno žiadateľovi odpustiť sumu rovnajúcu sa zostatku úveru.
+> (7) Ak ku dňu podania žiadosti podľa odseku 6 je zostatok úveru nižší ako 2 000 eur, možno žiadateľovi odpustiť sumu rovnajúcu sa zostatku úveru.
 >
-> (8)
-> Podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) žiadateľovi podľa § 7 ods. 1 písm. a) je možné poskytnúť iba raz. Ak žiadateľ podľa odseku 4 písm. c) žije v spoločnej domácnosti s fyzickou osobou s ťažkým zdravotným postihnutím podľa osobitného predpisu aspoň jeden rok a žiadateľ zabezpečuje tejto fyzickej osobe bývanie, táto podmienka sa vzťahuje na nich oboch.
+> (8) Podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) žiadateľovi podľa § 7 ods. 1 písm. a) je možné poskytnúť iba raz. Ak žiadateľ podľa odseku 4 písm. c) žije v spoločnej domácnosti s fyzickou osobou s ťažkým zdravotným postihnutím podľa osobitného predpisu aspoň jeden rok a žiadateľ zabezpečuje tejto fyzickej osobe bývanie, táto podmienka sa vzťahuje na nich oboch.
 >
-> (9)
-> Žiadateľovi podľa § 7 ods. 1 písm. b), c) a f) možno podporu na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) poskytnúť, ak
-> a) priemerná podlahová plocha22) obstarávaného nájomného bytu neprevýši 60 m², okrem obstarávaného nájomného bytu podľa § 6 ods. 1 písm. b) tretieho bodu bodu 3c,
-> b) obstarávacie náklady stavby prepočítané na m² podlahovej plochy nájomného bytu nepresiahnu hodnotu ustanovenú osobitným predpisom,23)
+> (9) Žiadateľovi podľa § 7 ods. 1 písm. b), c) a f) možno podporu na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) poskytnúť, ak
+>
+> a) priemerná podlahová plocha22) obstarávaného nájomného bytu neprevýši 60 m2, okrem obstarávaného nájomného bytu podľa § 6 ods. 1 písm. b) tretieho bodu bodu 3c,
+>
+> b) obstarávacie náklady stavby prepočítané na m2 podlahovej plochy nájomného bytu nepresiahnu hodnotu ustanovenú osobitným predpisom,23)
+>
 > c) sa žiadateľ v zmluve zaviaže, že
+>
 > 1. zriadi záložné právo na nájomný byt obstaraný podľa tohto zákona v prospech fondu na zabezpečenie peňažných pohľadávok fondu vyplývajúcich z úveru,
+>
 > 2. zriadi záložné právo na nájomný byt obstaraný podľa tohto zákona v prospech fondu na zabezpečenie dodržania podmienok podľa § 14e ods. 1 a
+>
 > 3. dodrží pri prenájme osobitný predpis,24) ak odsek 16 neustanovuje inak,
+>
 > d) z celkového počtu obstarávaných nájomných bytov v bytovej budove alebo v nebytovej budove, ktorá má zriadený výťah, minimálne 15 % bytov je navrhnutých univerzálne z hľadiska stavebných konštrukcií a to tak, aby ich mohli využívať osoby so zdravotným postihnutím bez dodatočných úprav týchto konštrukcií; podrobnosti univerzálneho navrhovania ustanoví Úrad pre územné plánovanie a výstavbu Slovenskej republiky všeobecne záväzným právnym predpisom.
 >
-> (10)
-> Žiadateľovi podľa § 7 ods. 1 písm. g) možno podporu na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) poskytnúť, ak
-> a) priemerná podlahová plocha22) obstarávaného nájomného bytu neprevýši 70 m²,
+> (10) Žiadateľovi podľa § 7 ods. 1 písm. g) možno podporu na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) poskytnúť, ak
+>
+> a) priemerná podlahová plocha22) obstarávaného nájomného bytu neprevýši 70 m2,
+>
 > b) sa žiadateľ v zmluve zaviaže, že
+>
 > 1. zriadi záložné právo na nájomný byt obstaraný podľa tohto zákona v prospech fondu na zabezpečenie peňažných pohľadávok fondu vyplývajúcich z úveru,
+>
 > 2. zriadi záložné právo na nájomný byt obstaraný podľa tohto zákona v prospech fondu na zabezpečenie dodržania podmienok podľa § 14e ods. 2,
+>
 > 3. najmenej 80 % z obstarávaných nájomných bytov prenajme fyzickým osobám žijúcim v spoločnej domácnosti s mesačným príjmom domácnosti najviac vo výške päťnásobku životného minima domácnosti a
+>
 > 4. ročné nájomné určí vo výške najviac 10 % z obstarávacieho nákladu nájomného bytu.
 >
-> (11)
-> Splnenie podmienky príjmu domácnosti podľa odseku 10 písm. b) tretieho bodu sa posudzuje pri uzavieraní zmluvy o nájme nájomného bytu. Na zmenu výšky príjmu domácnosti podľa prvej vety počas platnosti zmluvy o nájme nájomného bytu sa neprihliada. Povinnosť splnenia podmienky príjmu domácnosti pri uzavieraní zmluvy o nájme nájomného bytu podľa odseku 10 písm. b) tretieho bodu sa nevzťahuje na prípady, ak obstarávané nájomné byty žiadateľ prenajíma fyzickým osobám, ktoré sú zdravotníckymi pracovníkmi24a) a ktoré sú zároveň zamestnancami žiadateľa.
+> (11) Splnenie podmienky príjmu domácnosti podľa odseku 10 písm. b) tretieho bodu sa posudzuje pri uzavieraní zmluvy o nájme nájomného bytu. Na zmenu výšky príjmu domácnosti podľa prvej vety počas platnosti zmluvy o nájme nájomného bytu sa neprihliada. Povinnosť splnenia podmienky príjmu domácnosti pri uzavieraní zmluvy o nájme nájomného bytu podľa odseku 10 písm. b) tretieho bodu sa nevzťahuje na prípady, ak obstarávané nájomné byty žiadateľ prenajíma fyzickým osobám, ktoré sú zdravotníckymi pracovníkmi24a) a ktoré sú zároveň zamestnancami žiadateľa.
 >
-> (12)
-> Podporu na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) možno poskytnúť len vtedy, ak žiadateľ podľa § 7 ods. 1
-> a) písm. b) a c) obstaráva nájomný byt na svojom území,
-> b) písm. f) a g) obstaráva nájomný byt na území Slovenskej republiky.
+> (12) Podporu na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) možno poskytnúť len vtedy, ak žiadateľ podľa
 >
-> (13)
-> Podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) a na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) možno poskytnúť aj, ak žiadateľ uzavrel so stavebníkom zmluvu o budúcej kúpnej zmluve a následne kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie obstarávaného bytu alebo nájomného bytu.
+> a) § 7 ods. 1 písm. b), c) alebo písm. f) obstaráva nájomný byt na svojom území alebo
 >
-> (14)
-> Podporu na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) v rodinnom dome možno poskytnúť iba vtedy, ak sa v rodinnom dome nachádzajú najmenej dva byty.
+> b) § 7 ods. 1 písm. g) obstaráva nájomný byt na území Slovenskej republiky.
 >
-> (15)
-> Podporu na obstaranie toho istého nájomného bytu podľa § 6 ods. 1 písm. b) je možné poskytnúť iba raz.
+> (13) Podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) a na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) možno poskytnúť aj, ak žiadateľ uzavrel so stavebníkom zmluvu o budúcej kúpnej zmluve a následne kúpnu zmluvu uzavrie najneskôr do konca mesiaca december v druhom kalendárnom roku nasledujúcom po roku, v ktorom bola uzavretá zmluva. Spolu s následnou kúpnou zmluvou žiadateľ predloží fondu aj právoplatné kolaudačné rozhodnutie alebo kolaudačné osvedčenie obstarávaného bytu alebo nájomného bytu.
 >
-> (16)
-> Podporu na obstaranie nájomného bytu podľa odseku 9 vo výške 100 % obstarávacieho nákladu možno poskytnúť žiadateľovi podľa § 7 ods. 1 písm. b), c) a f), ak
+> (14) Podporu na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) v rodinnom dome možno poskytnúť iba vtedy, ak sa v rodinnom dome nachádzajú najmenej dva byty.
+>
+> (15) Podporu na obstaranie toho istého nájomného bytu podľa § 6 ods. 1 písm. b) je možné poskytnúť iba raz.
+>
+> (16) Podporu na obstaranie nájomného bytu podľa odseku 9 vo výške 100 % obstarávacieho nákladu možno poskytnúť žiadateľovi podľa § 7 ods. 1 písm. b), c) a f), ak
+>
 > a) žiadateľ preukáže, že v období 12 mesiacov pred podaním žiadosti podľa § 15 ods. 2 mal uzavreté nájomné zmluvy na 85 % nájomných bytov vo vlastníctve žiadateľa,
+>
 > b) sa stavba nachádza v obci,
+>
 > 1. ktorá sa nachádza v okrese s nízkou mierou nezamestnanosti,
+>
 > 2. na území ktorej sa realizuje výstavba priemyselného parku alebo sa nachádza priemyselný park, alebo
+>
 > 3. na území ktorej sa realizuje významná investícia podľa osobitného predpisu24b) a
+>
 > c) sa žiadateľ zaviaže, že minimálne 80 % z obstarávaných nájomných bytov prenajme fyzickým osobám žijúcim v domácnosti s mesačným príjmom domácnosti najviac vo výške štvornásobku životného minima domácnosti; splnenie podmienky príjmu domácnosti sa posudzuje pri uzavieraní zmluvy o nájme nájomného bytu a na zmenu príjmu domácnosti sa počas platnosti zmluvy neprihliada.
 >
-> (17)
-> Na účely tohto zákona okresom s nízkou mierou nezamestnanosti je okres, v ktorom podiel disponibilných uchádzačov o zamestnanie na obyvateľstve v produktívnom veku, ktorý vykazuje Ústredie práce, sociálnych vecí a rodiny, bol v priemere za kalendárny rok predchádzajúci kalendárnemu roku podania žiadosti nižší ako priemerný podiel disponibilných uchádzačov o zamestnanie na obyvateľstve v produktívnom veku v Slovenskej republike za kalendárny rok predchádzajúci kalendárnemu roku podania žiadosti.
+> (17) Na účely tohto zákona okresom s nízkou mierou nezamestnanosti je okres, v ktorom podiel disponibilných uchádzačov o zamestnanie na obyvateľstve v produktívnom veku, ktorý vykazuje Ústredie práce, sociálnych vecí a rodiny, bol v priemere za kalendárny rok predchádzajúci kalendárnemu roku podania žiadosti nižší ako priemerný podiel disponibilných uchádzačov o zamestnanie na obyvateľstve v produktívnom veku v Slovenskej republike za kalendárny rok predchádzajúci kalendárnemu roku podania žiadosti.
 >
-> (18)
-> Počas lehoty splatnosti úveru na obstaranie bytu podľa § 6 ods. 1 písm. a) alebo na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) možno zmeniť účel podpory len vtedy, ak žiadateľ obstaráva byt alebo nájomný byt naďalej spĺňajúci podmienky podľa odseku 1.
+> (18) Počas lehoty splatnosti úveru na obstaranie bytu podľa § 6 ods. 1 písm. a) alebo na obstaranie nájomného bytu podľa § 6 ods. 1 písm. b) možno zmeniť účel podpory len vtedy, ak žiadateľ obstaráva byt alebo nájomný byt naďalej spĺňajúci podmienky podľa odseku 1.
 >
-> (19)
-> Ak žiadateľ podľa odseku 4 nadobúda byt podľa § 6 ods. 1 písm. a) do podielového spoluvlastníctva, jednotliví spoluvlastníci zodpovedajú za záväzky vyplývajúce z úveru poskytnutého podľa tohto zákona spoločne a nerozdielne.
+> (19) Ak žiadateľ podľa odseku 4 nadobúda byt podľa § 6 ods. 1 písm. a) do podielového spoluvlastníctva, jednotliví spoluvlastníci zodpovedajú za záväzky vyplývajúce z úveru poskytnutého podľa tohto zákona spoločne a nerozdielne.
+>
+> (20) Podporu na obstaranie bytu podľa § 6 ods. 1 písm. a) možno poskytnúť žiadateľovi podľa odseku 4 len vtedy, ak je žiadateľ vlastníkom alebo spoluvlastníkom najviac jednej nehnuteľnosti určenej na bývanie, ktorá sa nachádza na území Slovenskej republiky.
+>
+> (21) Podmienka podľa odseku 20 sa u žiadateľa podľa odseku 4 písm. a) až d) posudzuje spoločne. Ak má člen domácnosti alebo fyzická osoba s ťažkým zdravotným postihnutím podľa odseku 4 písm. c) manžela, podmienka podľa odseku 20 sa posudzuje u všetkých spoločne.
+>
+> (22) Do limitu vlastnených nehnuteľností určených na bývanie podľa odseku 20 sa nezapočítajú vlastnícke podiely nadobudnuté dedením alebo darovaním v priamom rade, ak vlastnícky podiel žiadateľa nepresahuje 50 % a v tejto nehnuteľnosti nemá trvalý pobyt.
 
-Ustanovenie § 10 je najrozsiahlejším a najdetailnejším ustanovením kapitoly a upravuje osobitné podmienky poskytnutia podpory pre dva najfrekventovanejšie účely — obstaranie bytu do osobného vlastníctva a obstaranie nájomného bytu. Odseky 1 až 3 stanovujú plošné limity — podlahová plocha bytu v bytovom alebo polyfunkčnom dome nesmie prevýšiť 80 m², v rodinnom dome 120 m² (s podmienkou, že aspoň polovica tejto plochy slúži na bývanie), pričom limit možno zvýšiť o 10 % pre byty určené osobám so zdravotným postihnutím alebo byty v pamiatkovo chránených budovách a lokalitách svetového dedičstva (odsek 2). Odsek 3 zo započítania podlahovej plochy vylučuje nízke podkrovné priestory, balkóny, lodžie, terasy a menšie garáže — tieto plošné limity majú zabezpečiť, že podpora smeruje k štandardnému, nie nadštandardnému bydliu.
+Ustanovenie § 10 je najrozsiahlejším a najdetailnejším ustanovením kapitoly a upravuje osobitné podmienky poskytnutia podpory pre dva najfrekventovanejšie účely — obstaranie bytu do vlastníctva a obstaranie nájomného bytu. Odseky 1 až 3 stanovujú plošné limity — podlahová plocha bytu v bytovom alebo polyfunkčnom dome nesmie prevýšiť 80 m², v rodinnom dome 120 m² (s podmienkou, že viac ako polovica tejto plochy je určená na bývanie), pričom limit možno zvýšiť najviac o 10 % pre byty stavebne určené na bývanie osôb so zdravotným postihnutím podľa prílohy č. 1 alebo byty, ktoré sú národnou kultúrnou pamiatkou či sa nachádzajú v lokalitách svetového dedičstva (odsek 2). Odsek 3 zo započítania podlahovej plochy v rodinnom dome vylučuje nízke podkrovné priestory, balkóny, lodžie, terasy a garáže do 25 m² — plošné limity majú zabezpečiť, že podpora smeruje k štandardnému, nie nadštandardnému bývaniu.
 
-Odsek 4 vymedzuje osobitnú (užšiu) skupinu fyzických osôb oprávnených žiadať o podporu na obstaranie bytu do vlastníctva — ide o sociálne motivovanú cieľovú skupinu: mladé manželské páry do 35 rokov, manželov alebo rodičov s malým dieťaťom, členov domácnosti s osobou s ťažkým zdravotným postihnutím, osoby po skončení ústavnej alebo náhradnej starostlivosti a osamelých rodičov. Táto úprava zreteľne ukazuje, že podpora na kúpu bytu do vlastníctva nie je určená všetkým fyzickým osobám podľa § 7 ods. 1 písm. a), ale len vymedzeným sociálne zraniteľným alebo znevýhodneným skupinám žiadateľov. Odsek 5 tieto podmienky doplňuje príjmovým testom — mesačný príjem žiadateľa (a spoločne posudzovaných osôb) nesmie prevýšiť päťnásobok životného minima, čím sa podpora ďalej cieli na strednopríjmové a nižšiepríjmové domácnosti.
+Odsek 4 vymedzuje užšiu skupinu fyzických osôb oprávnených žiadať o podporu na obstaranie bytu do vlastníctva — mladé manželské páry do 35 rokov, manželov alebo rodičov s dieťaťom do šiestich rokov, člena domácnosti s osobou s ťažkým zdravotným postihnutím (alebo túto osobu samu), osoby po skončení starostlivosti a osamelých rodičov s dieťaťom do 15 rokov. Podpora na kúpu bytu teda nie je určená všetkým fyzickým osobám podľa § 7 ods. 1 písm. a), ale len vymedzeným sociálne zraniteľným skupinám. Od 1. 1. 2027 novela sprísnila písmeno c): jeden rok spoločného života v domácnosti s osobou s ťažkým zdravotným postihnutím sa počíta spätne ku dňu podania žiadosti („aspoň jeden rok pred podaním žiadosti“) a pribudla podmienka, že v obstarávanom byte budú mať žiadateľ aj osoba s ťažkým zdravotným postihnutím trvalý pobyt. Tým sa má zabrániť účelovému využitiu tejto skupiny, keď by byt nebol skutočne určený na spoločné bývanie. Odsek 5 dopĺňa príjmový test — mesačný príjem žiadateľa a spoločne posudzovaných osôb nesmie prevýšiť päťnásobok životného minima.
 
-Odseky 6 až 8 zavádzajú motivačný nástroj čiastočného odpustenia úveru vo výške 2 000 eur pri narodení alebo osvojení dieťaťa počas trvania zmluvy (s primeranou úpravou pre nižší zostatok úveru v odseku 7) a zásadu jednorazovosti podpory na obstaranie bytu do vlastníctva (odsek 8), pri ktorej sa navyše rieši situácia spoločného zabezpečovania bývania osobe s ťažkým zdravotným postihnutím zo strany dvoch žiadateľov. Odseky 9 až 11 upravujú podmienky poskytnutia podpory na nájomné byty žiadateľom podľa § 7 ods. 1 písm. b), c) a f) (obce, samosprávne kraje, neziskové organizácie) — plošný limit 60 m² s výjimkou pre osobitné prípady stavebnej úpravy, limit obstarávacích nákladov na m² ustanovený osobitným predpisom, povinnosť zriadenia záložného práva v prospech fondu a dodržania osobitného predpisu pri prenájme, a napokon požiadavku bezbariérovosti aspoň 15 % bytov v budovách s výťahom.
+Novela zároveň s účinnosťou od 1. 1. 2027 doplnila odseky 20 až 22 s majetkovým testom. Podporu na obstaranie bytu možno žiadateľovi podľa odseku 4 poskytnúť len vtedy, ak je vlastníkom alebo spoluvlastníkom najviac jednej nehnuteľnosti určenej na bývanie na území Slovenskej republiky (odsek 20). Pri žiadateľoch podľa odseku 4 písm. a) až d) sa podmienka posudzuje spoločne (napríklad u oboch manželov dohromady) a ak má člen domácnosti alebo osoba s ťažkým zdravotným postihnutím podľa písmena c) manžela, posudzuje sa u všetkých spoločne (odsek 21). Pri osamelom rodičovi podľa písmena e) sa teda posudzuje len jeho vlastný majetok. Do limitu sa nezapočítavajú vlastnícke podiely nadobudnuté dedením alebo darovaním v priamom rade, ak podiel žiadateľa nepresahuje 50 % a žiadateľ v tejto nehnuteľnosti nemá trvalý pobyt (odsek 22); obe podmienky musia byť splnené súčasne. Majetkový test dopĺňa príjmový test podľa odseku 5 a smeruje zvýhodnený úver k osobám, ktoré si vlastné bývanie ešte nezabezpečili.
 
-Odsek 10 upravuje analogické, ale prísnejšie podmienky pre žiadateľa podľa § 7 ods. 1 písm. g) (iné právnické osoby, typicky súkromných investorov) — vyšší plošný limit 70 m², ale s doplnkovými podmienkami sociálneho cielenia nájmu: najmenej 80 % bytov musí byť prenajatých domácnostiam s príjmom do päťnásobku životného minima domácnosti a ročné nájomné je limitované na 10 % z obstarávacieho nákladu. Tento model umožňuje zapojiť súkromný kapitál do výstavby nájomného bývania, avšak s podmienkou, že výsledné nájomné bývanie zostane sociálne dostupné a nebude slúžiť na voľnotrhové (ziskové) nájomné bydlisko bez regulácie. Odsek 11 stanovuje, že splnenie príjmovej podmienky sa posudzuje len pri uzavretí nájomnej zmluvy a nemení sa počas jej trvania (čo chráni nájomcu pred stratou nájomného bytu pri neskoršom raste príjmu), s výjimkou pre nájomcov, ktorí sú zdravotníckymi pracovníkmi a súčasne zamestnancami žiadateľa — táto výjimka reaguje na potrebu zabezpečiť bydlisko pre zdravotnícky personál bez ohľadu na jeho príjem.
+Odseky 6 a 7 zavádzajú motivačný nástroj odpustenia 2 000 eur z úveru pri narodení alebo osvojení dieťaťa počas platnosti zmluvy (pri nižšom zostatku sa odpustí zostatok úveru). Odsek 8 zakotvuje zásadu jednorazovosti podpory na obstaranie bytu do vlastníctva, ktorá sa pri žiadateľovi podľa odseku 4 písm. c) vzťahuje aj na osobu s ťažkým zdravotným postihnutím, s ktorou žije v spoločnej domácnosti. Odseky 9 až 11 upravujú podmienky podpory na nájomné byty — pre žiadateľov podľa § 7 ods. 1 písm. b), c) a f) (obce, samosprávne kraje, neziskové organizácie) priemerná podlahová plocha do 60 m² (okrem bytov podľa § 6 ods. 1 písm. b) tretieho bodu bodu 3c), limit obstarávacích nákladov na m² podľa osobitného predpisu, dvojité záložné právo v prospech fondu, dodržanie osobitného predpisu pri prenájme a požiadavka, aby aspoň 15 % bytov v budovách s výťahom bolo navrhnutých univerzálne (k účinnosti tejto podmienky pozri § 23j).
 
-Odsek 12 stanovuje územné obmedzenie — obce a samosprávne kraje môžu nájomný byt obstarávať len na svojom území (v súlade so svojou územnou pôsobnosťou), zatiaľ čo neziskové organizácie a iné právnické osoby môžu obstarávať nájomné byty kdekoľvek na území Slovenskej republiky. Odsek 13 umožňuje financovanie prostredníctvom zmluvy o budúcej kúpnej zmluve so stavebníkom s následným uzavretím kúpnej zmluvy v stanovenej lehote (najneskôr do konca druhého nasledujúceho kalendárneho roka), čo je bežný model pri kúpe bytov v procese výstavby (tzv. „kúpa na papieri“ v spojení s neskorším odovzdaním). Odsek 14 vyžaduje pri nájomných bytoch v rodinnom dome existenciu aspoň dvoch bytov (odlíšenie od bežného jednogeneračného rodinného domu) a odsek 15 opakuje zásadu jednorazovosti podpory, tentokrát vo vzťahu k tomu istému nájomnému bytu.
+Odsek 10 upravuje podmienky pre žiadateľa podľa § 7 ods. 1 písm. g) (iné právnické osoby, typicky súkromných investorov) — vyšší plošný limit 70 m², ale s podmienkami sociálneho cielenia: najmenej 80 % bytov musí byť prenajatých domácnostiam s príjmom do päťnásobku životného minima a ročné nájomné je limitované na 10 % z obstarávacieho nákladu. Tento model umožňuje zapojiť súkromný kapitál do výstavby nájomného bývania s podmienkou, že výsledné bývanie zostane cenovo dostupné. Odsek 11 stanovuje, že príjmová podmienka sa posudzuje len pri uzavretí nájomnej zmluvy a neskoršia zmena príjmu sa neprihliada, s výnimkou pre nájomcov, ktorí sú zdravotníckymi pracovníkmi a zamestnancami žiadateľa — táto výnimka reaguje na potrebu zabezpečiť bývanie pre zdravotnícky personál bez ohľadu na jeho príjem.
 
-Odseky 16 a 17 zavádzajú osobitný, výhodnejší režim 100 % financovania nájomného bytu pre žiadateľov v regiónoch s vysokou nezamestnanosťou, priemyselnými parkami alebo významnými investíciami — podmienkou je preukázanie vysokej obsadenosti existujúceho nájomného bytového fondu žiadateľa (85 %) a záväzok prenajímať aspoň 80 % bytov domácnostiam s príjmom do štvornásobku životného minima. Ide o cielený nástroj podpory bytovej výstavby v regiónoch s deficitom pracovnej sily spôsobeným nedostatkom bydlenia, typicky v súvislosti s veľkými priemyselnými investíciami. Odsek 17 definuje „okres s nízkou mierou nezamestnanosti“ porovnaním podielu disponibilných uchádzačov o zamestnanie s celoslovenským priemerom.
+Odsek 12 stanovuje územné obmedzenie, ktoré novela od 1. 1. 2027 zmenila. Obce, samosprávne kraje a po novom aj neziskové organizácie podľa § 7 ods. 1 písm. f) môžu nájomný byt obstarávať len „na svojom území“; územne neobmedzene (na celom území Slovenskej republiky) môžu obstarávať už len iné právnické osoby podľa § 7 ods. 1 písm. g). Pri neziskovej organizácii zákon pojem „jej územie“ bližšie nevymedzuje, preto bude potrebné ho v praxi fondu vykladať v nadväznosti na územnú pôsobnosť, v ktorej organizácia poskytuje všeobecne prospešné služby v oblasti bývania. Odsek 13 umožňuje financovanie prostredníctvom zmluvy o budúcej kúpnej zmluve so stavebníkom s následným uzavretím kúpnej zmluvy najneskôr do konca druhého nasledujúceho kalendárneho roka a predložením kolaudačného rozhodnutia alebo osvedčenia. Odsek 14 vyžaduje pri nájomných bytoch v rodinnom dome aspoň dva byty a odsek 15 zakotvuje jednorazovosť podpory na ten istý nájomný byt.
 
-Odsek 18 umožňuje počas trvania úveru zmeniť účel podpory (napríklad z bytu na iný byt) len za predpokladu, že novo obstarávaný byt alebo nájomný byt naďalej spĺňa plošné limity podľa odseku 1 — táto flexibilita reaguje na životné situácie žiadateľov (napríklad zmenu veľkosti domácnosti), avšak bez rozšírenia rámca podmienok zákona. Odsek 19 napokon rieši zodpovednosť pri nadobudnutí bytu do podielového spoluvlastníctva viacerých žiadateľov podľa odseku 4 — zodpovedajú za záväzky z úveru spoločne a nerozdielne, čo zabezpečuje fondu plnú vymáhateľnosť pohľadávky voči každému zo spoluvlastníkov bez ohľadu na veľkosť jeho podielu.
+Odseky 16 a 17 zavádzajú osobitný režim 100 % financovania nájomného bytu pre obce, samosprávne kraje a neziskové organizácie, ak stavba leží v obci v okrese s nízkou mierou nezamestnanosti, v obci s priemyselným parkom alebo s významnou investíciou — podmienkou je preukázanie obsadenosti existujúcich nájomných bytov žiadateľa (85 % za 12 mesiacov pred podaním žiadosti) a záväzok prenajímať aspoň 80 % bytov domácnostiam s príjmom do štvornásobku životného minima. Ide o nástroj podpory bytovej výstavby v regiónoch, kde nedostatok bývania brzdí obsadzovanie pracovných miest. Odsek 17 definuje „okres s nízkou mierou nezamestnanosti“ porovnaním podielu disponibilných uchádzačov o zamestnanie s celoslovenským priemerom za predchádzajúci kalendárny rok.
+
+Odsek 18 umožňuje počas lehoty splatnosti úveru zmeniť účel podpory len vtedy, ak žiadateľ obstaráva byt alebo nájomný byt naďalej spĺňajúci plošné limity podľa odseku 1. Odsek 19 rieši zodpovednosť pri nadobudnutí bytu do podielového spoluvlastníctva viacerých žiadateľov podľa odseku 4 — za záväzky z úveru zodpovedajú spoločne a nerozdielne, čo zabezpečuje fondu vymáhateľnosť celej pohľadávky voči každému zo spoluvlastníkov bez ohľadu na veľkosť jeho podielu.
 
 Za § 10 zaraďuje zákon ďalší medzinadpis „Podmienky poskytnutia podpory na obnovu bytovej budovy“, ktorý uvádza skupinu ustanovení § 11 a § 12 upravujúcich osobitné podmienky pre jednotlivé formy obnovy bytového domu podľa § 6 ods. 1 písm. c).
 

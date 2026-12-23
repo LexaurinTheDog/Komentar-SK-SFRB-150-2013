@@ -2,7 +2,9 @@
 
 Odborný komentár k slovenskému zákonu o Štátnom fonde rozvoja bývania — základnému predpisu upravujúcemu postavenie a činnosť Štátneho fondu rozvoja bývania, poskytovanie podpory (úver, dotácia) na rozvoj bývania, podmienky a účel poskytovania podpory (výstavba, obnova a kúpa bytov, technická vybavenosť), konanie o poskytnutí podpory, ako aj kontrolu použitia poskytnutých prostriedkov. Zákon nadobudol účinnosť 1. januára 2014. Komentár pokrýva Čl. I (§ 1 – § 25) — **41 paragrafových jednotiek**.
 
-Konsolidované znenie k **1. 1. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2013/150/20260101.html).
+Konsolidované znenie k **1. 1. 2027**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2013/150/20270101.html).
+
+Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027 (zmeny vykonané zákonmi č. 243/2026 Z. z. a č. 326/2026 Z. z.); prepracované boli ustanovenia § 8, § 10, § 14, § 14a, § 14c, § 14d, § 15 a § 23j. Ďalšie budúce znenia neboli ku dňu aktualizácie na Slov-Lexe evidované.
 
 ## Obsah
 
